@@ -1,0 +1,40 @@
+{
+  "name": "botpress-domain-intelligence",
+  "version": "0.1.0",
+  "description": "Marketplace-hosted Codex plugin for Botpress analysis, workflow planning, and implementation guide generation.",
+  "author": {
+    "name": "Glimake",
+    "email": "info@glimake.ru",
+    "url": "https://github.com/glimake"
+  },
+  "homepage": "https://github.com/glimake/glimake-botpress-marketplace",
+  "repository": "https://github.com/glimake/glimake-botpress-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "botpress",
+    "codex",
+    "workflow",
+    "plugin"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Botpress Domain Intelligence",
+    "shortDescription": "Design Botpress bots from business briefs with citations and validation",
+    "longDescription": "Marketplace-hosted plugin that analyzes Botpress bot requests, plans workflows, generates specialist artifacts, and assembles a validated implementation guide inside any opened Codex workspace.",
+    "developerName": "Glimake",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/glimake/glimake-botpress-marketplace",
+    "privacyPolicyURL": "https://github.com/glimake/glimake-botpress-marketplace",
+    "termsOfServiceURL": "https://github.com/glimake/glimake-botpress-marketplace",
+    "defaultPrompt": [
+      "Create a Botpress implementation guide from the user's plain-language request inside the current workspace.",
+      "Plan Botpress workflows, hooks, tables, and integrations with source-backed reasoning and write the result to botpress-output.",
+      "Validate my Botpress code cards and workflow design using workspace docs, shared cache, or the bundled fallback catalog."
+    ],
+    "brandColor": "#1F6FEB"
+  }
+}

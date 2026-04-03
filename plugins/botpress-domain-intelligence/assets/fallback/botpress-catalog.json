@@ -1,0 +1,5524 @@
+{
+  "generated_at": "2026-04-03T11:34:32.069Z",
+  "source_root": "bundled-fallback",
+  "cards": [
+    "Agents",
+    "AI Generate Text",
+    "AI Task",
+    "AI Transition",
+    "Capture Information",
+    "Execute Code",
+    "Fixed Schedule",
+    "Flow Logic",
+    "Send Messages",
+    "Set inactivity timeout",
+    "Tables",
+    "Utilities",
+    "Webchat"
+  ],
+  "nodes": [
+    "Add a Node",
+    "Add an Autonomous Node",
+    "Autonomous Node",
+    "Copy/Delete a Node",
+    "End Node",
+    "Entry Node",
+    "Exit Node",
+    "Move a Node",
+    "Nodes",
+    "Rename a Node",
+    "Standard Node",
+    "Start Node",
+    "Test a Node",
+    "Types of Node"
+  ],
+  "integrations": [
+    "Apify (Advanced Website Crawler)",
+    "Apollo",
+    "Asana",
+    "Attio",
+    "BambooHR",
+    "Canny",
+    "Chat",
+    "Chatwoot",
+    "Conversation Analyzer",
+    "Email Notifier",
+    "GitHub",
+    "Gmail",
+    "Google Analytics",
+    "Google Calendar",
+    "Google Sheets",
+    "HubSpot",
+    "Human-in-the-Loop (HITL)",
+    "Hunter",
+    "Improvement",
+    "Instagram",
+    "Intercom",
+    "Klaviyo",
+    "Knowledge Base Optimization",
+    "Line",
+    "Loops",
+    "MailerLite",
+    "Mapping from Botpress to WhatsApp",
+    "Mapping from WhatsApp to Botpress",
+    "Messenger and Facebook",
+    "Microsoft Teams",
+    "Mintlify",
+    "Notion",
+    "Persat",
+    "Pipedrive",
+    "Slack",
+    "Start a WhatsApp conversation proactively",
+    "Telegram",
+    "Trello",
+    "Twilio",
+    "Viber",
+    "Vonage",
+    "Webhook",
+    "Workable",
+    "Zapier",
+    "Zendesk",
+    "Zendesk Messaging"
+  ],
+  "hook_types": [
+    "After Conversation End",
+    "After Incoming",
+    "After LLMz Execution",
+    "After LLMz iteration",
+    "After Turn End",
+    "Before Incoming",
+    "Before LLMz Execution",
+    "Before Outgoing"
+  ],
+  "built_in_workflows": [
+    "Conversation End",
+    "Error",
+    "Main",
+    "Timeout"
+  ],
+  "files": [
+    {
+      "path": "adk/cli-reference.md",
+      "title": "CLI reference",
+      "headings": [
+        "Global flags",
+        "Commands",
+        "`adk init`",
+        "`adk dev`",
+        "`adk build`",
+        "`adk deploy`",
+        "`adk add`",
+        "`adk chat`",
+        "`adk mcp`",
+        "`adk mcp:init`",
+        "`adk login`",
+        "`adk profiles`",
+        "`adk profiles list`",
+        "`adk profiles set`",
+        "`adk upgrade`",
+        "`adk remove`",
+        "`adk search`",
+        "`adk list`",
+        "`adk info`",
+        "`adk link`",
+        "`adk self-upgrade`",
+        "`adk assets`",
+        "`adk assets sync`",
+        "`adk assets list`",
+        "`adk assets status`",
+        "`adk assets pull`",
+        "`adk config`",
+        "`adk config:get`",
+        "`adk config:set`",
+        "`adk kb`",
+        "`adk kb sync`",
+        "`adk telemetry`",
+        "Project scripts"
+      ]
+    },
+    {
+      "path": "adk/concepts/actions.md",
+      "title": "Actions",
+      "headings": [
+        "Creating an action",
+        "Action input and output",
+        "Calling actions",
+        "As a tool in a conversation",
+        "Integration actions",
+        "Best practices",
+        "Reference",
+        "Action props",
+        "Handler parameters"
+      ]
+    },
+    {
+      "path": "adk/concepts/conversations.md",
+      "title": "Conversations",
+      "headings": [
+        "Creating a conversation",
+        "Channel matching",
+        "Conversation handler",
+        "Using knowledge bases",
+        "Using hooks",
+        "Conversation instance",
+        "Sending messages",
+        "Typing indicators",
+        "Conversation tags",
+        "Trigger subscriptions",
+        "Multiple conversations",
+        "Reference",
+        "Conversation props",
+        "Handler parameters",
+        "Message handler",
+        "Event handler",
+        "Workflow request handler"
+      ]
+    },
+    {
+      "path": "adk/concepts/knowledge.md",
+      "title": "Knowledge",
+      "headings": [
+        "Creating a knowledge base",
+        "Data sources",
+        "Website source",
+        "From a sitemap",
+        "From a base URL",
+        "From `llms.txt`",
+        "From specific URLs",
+        "Website source options",
+        "File source",
+        "Directory source options",
+        "Table source",
+        "Using knowledge in conversations",
+        "Refreshing knowledge",
+        "Force refresh",
+        "Refresh a specific source",
+        "Reference",
+        "Knowledge props"
+      ]
+    },
+    {
+      "path": "adk/concepts/tables.md",
+      "title": "Tables",
+      "headings": [
+        "Creating a table",
+        "Naming a table",
+        "Table schema",
+        "Simple definition",
+        "Extended definition",
+        "Using tables",
+        "Reference"
+      ]
+    },
+    {
+      "path": "adk/concepts/tools.md",
+      "title": "Tools",
+      "headings": [
+        "Creating a tool",
+        "Tool input and output",
+        "Using tools in conversations",
+        "Converting actions to tools",
+        "Converting workflows to tools",
+        "Tool handler",
+        "Multiple tools",
+        "Tool descriptions",
+        "Signals",
+        "ThinkSignal",
+        "Best practices",
+        "Reference",
+        "Tool props",
+        "Handler parameters"
+      ]
+    },
+    {
+      "path": "adk/concepts/triggers.md",
+      "title": "Triggers",
+      "headings": [
+        "Creating a trigger",
+        "Naming a Trigger",
+        "Event structure",
+        "Multiple event subscriptions",
+        "Reference",
+        "Trigger props",
+        "Handler parameters"
+      ]
+    },
+    {
+      "path": "adk/concepts/workflows/overview.md",
+      "title": "Workflows",
+      "headings": [
+        "Creating a workflow",
+        "Scheduled workflows",
+        "Steps",
+        "Reference",
+        "Handling failing steps",
+        "Output",
+        "Reference",
+        "Workflow props",
+        "Handler parameters",
+        "Methods",
+        "`workflow.start()`",
+        "`workflow.getOrCreate()`",
+        "`workflow.asTool()`",
+        "`workflow.provide()`",
+        "Helper functions",
+        "`isWorkflowDataRequest()`",
+        "`isWorkflowCallback()`"
+      ]
+    },
+    {
+      "path": "adk/concepts/workflows/steps.md",
+      "title": "Steps",
+      "headings": [
+        "Parameters",
+        "Methods",
+        "`listen`",
+        "`sleep`",
+        "`sleepUntil`",
+        "`fail`",
+        "`abort`",
+        "`progress`",
+        "`waitForWorkflow`",
+        "`executeWorkflow`",
+        "`map`",
+        "`forEach`",
+        "`batch`",
+        "`request`"
+      ]
+    },
+    {
+      "path": "adk/introduction.md",
+      "title": "Introduction to the ADK",
+      "headings": [
+        "Get started",
+        "What is the ADK?",
+        "When to use the ADK"
+      ]
+    },
+    {
+      "path": "adk/managing-integrations.md",
+      "title": "Managing integrations",
+      "headings": [
+        "Adding integrations",
+        "Using the CLI",
+        "Using an alias",
+        "Manual configuration",
+        "Integration versions",
+        "Enabling and disabling",
+        "Integration configuration",
+        "Updating integrations",
+        "Using the CLI",
+        "Manually",
+        "Removing integrations",
+        "Using the CLI",
+        "Manually"
+      ]
+    },
+    {
+      "path": "adk/project-structure.md",
+      "title": "Project structure",
+      "headings": [
+        "Directory structure",
+        "Configuration files",
+        "`agent.config.ts`",
+        "`agent.json`",
+        "`package.json`",
+        "Source directories",
+        "`src/conversations/`",
+        "`src/workflows/`",
+        "`src/actions/`",
+        "`src/tools/`",
+        "`src/tables/`",
+        "`src/triggers/`",
+        "`src/knowledge/`",
+        "Global state and configuration",
+        "Bot state",
+        "User state",
+        "Configuration",
+        "Generated files",
+        "Next steps"
+      ]
+    },
+    {
+      "path": "adk/quickstart.md",
+      "title": "Quickstart",
+      "headings": [
+        "Installation",
+        "Create your first agent",
+        "Install dependencies",
+        "Test your agent",
+        "Start the development server",
+        "Chat in the terminal",
+        "View the ADK console",
+        "Build your agent",
+        "Deploy your agent",
+        "Next steps"
+      ]
+    },
+    {
+      "path": "adk/zai/overview.md",
+      "title": "Overview of Zai",
+      "headings": [
+        "Installation",
+        "Quick start",
+        "Usage examples",
+        "Get structured data from text",
+        "Verify a condition",
+        "Filter an array",
+        "Label content with categories",
+        "Rewrite text according to instructions",
+        "Summarize long content",
+        "Generate text from prompts",
+        "Sort items based on criteria",
+        "Rate items on a scale",
+        "Group items into categories",
+        "Answer questions with citations",
+        "Modify files with natural language"
+      ]
+    },
+    {
+      "path": "adk/zai/reference.md",
+      "title": "Zai reference",
+      "headings": [
+        "`Zai` class",
+        "Methods",
+        "`check()`",
+        "`extract()`",
+        "`filter()`",
+        "`label()`",
+        "`rewrite()`",
+        "`summarize()`",
+        "`text()`",
+        "`sort()`",
+        "`rate()`",
+        "`group()`",
+        "`answer()`",
+        "`patch()`",
+        "`with()`",
+        "`learn()`",
+        "Response methods",
+        "`result()`",
+        "`on()`",
+        "`off()`",
+        "`once()`",
+        "`bindSignal()`",
+        "`abort()`",
+        "`then()`",
+        "`catch()`"
+      ]
+    },
+    {
+      "path": "AGENTS.md",
+      "title": "Docs Authoring Instructions",
+      "headings": [
+        "Docs Authoring Instructions",
+        "File format",
+        "Frontmatter",
+        "Components and layout patterns",
+        "Writing style",
+        "Links, snippets, and assets",
+        "Section-level expectations"
+      ]
+    },
+    {
+      "path": "api-reference/admin-api/concepts.md",
+      "title": "Concepts",
+      "headings": [
+        "Account",
+        "Workspace",
+        "Workspace Member",
+        "Billing",
+        "Quotas",
+        "Common Quotas",
+        "Bot",
+        "Integration",
+        "Activity",
+        "Logs",
+        "Issues",
+        "Analytics"
+      ]
+    },
+    {
+      "path": "api-reference/admin-api/getting-started.md",
+      "title": "Getting started",
+      "headings": [
+        "Prerequisites",
+        "Two Ways to Interact with the API",
+        "Option 1: Using HTTP Requests",
+        "Example: Fetching bots",
+        "Option 2: Using the Botpress Client",
+        "Installation",
+        "Example: Fetching Workspaces with the Client",
+        "Error Handling",
+        "Example: Handling a 401 Unauthorized Error",
+        "Quotas/limits",
+        "Next Steps",
+        "Resources"
+      ]
+    },
+    {
+      "path": "api-reference/admin-api/openapi/breakDownWorkspaceUsageByBot.md",
+      "title": "breakDownWorkspaceUsageByBot",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/changeAISpendQuota.md",
+      "title": "changeAISpendQuota",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/chargeWorkspaceUnpaidInvoices.md",
+      "title": "chargeWorkspaceUnpaidInvoices",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/checkHandleAvailability.md",
+      "title": "checkHandleAvailability",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/createBot.md",
+      "title": "createBot",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/createBotVersion.md",
+      "title": "createBotVersion",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/createIntegration.md",
+      "title": "createIntegration",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/createIntegrationApiKey.md",
+      "title": "createIntegrationApiKey",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/createIntegrationShareableId.md",
+      "title": "createIntegrationShareableId",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/createInterface.md",
+      "title": "createInterface",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/createPersonalAccessToken.md",
+      "title": "createPersonalAccessToken",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/createPlugin.md",
+      "title": "createPlugin",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/createWorkspace.md",
+      "title": "createWorkspace",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/createWorkspaceMember.md",
+      "title": "createWorkspaceMember",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deleteBot.md",
+      "title": "deleteBot",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deleteBotIssue.md",
+      "title": "deleteBotIssue",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deleteIntegration.md",
+      "title": "deleteIntegration",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deleteIntegrationApiKey.md",
+      "title": "deleteIntegrationApiKey",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deleteIntegrationShareableId.md",
+      "title": "deleteIntegrationShareableId",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deleteInterface.md",
+      "title": "deleteInterface",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deletePersonalAccessToken.md",
+      "title": "deletePersonalAccessToken",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deletePlugin.md",
+      "title": "deletePlugin",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deleteWorkspace.md",
+      "title": "deleteWorkspace",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deleteWorkspaceMember.md",
+      "title": "deleteWorkspaceMember",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/deployBotVersion.md",
+      "title": "deployBotVersion",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getAccount.md",
+      "title": "getAccount",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getAccountPreference.md",
+      "title": "getAccountPreference",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getAllWorkspaceQuotaCompletion.md",
+      "title": "getAllWorkspaceQuotaCompletion",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getAuditRecords.md",
+      "title": "getAuditRecords",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getBot.md",
+      "title": "getBot",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getBotAnalytics.md",
+      "title": "getBotAnalytics",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getBotIssue.md",
+      "title": "getBotIssue",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getBotLogs.md",
+      "title": "getBotLogs",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getBotVersion.md",
+      "title": "getBotVersion",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getBotWebchat.md",
+      "title": "getBotWebchat",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getIntegration.md",
+      "title": "getIntegration",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getIntegrationByName.md",
+      "title": "getIntegrationByName",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getIntegrationLogs.md",
+      "title": "getIntegrationLogs",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getIntegrationShareableId.md",
+      "title": "getIntegrationShareableId",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getInterface.md",
+      "title": "getInterface",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getInterfaceByName.md",
+      "title": "getInterfaceByName",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getMultipleUsages.md",
+      "title": "getMultipleUsages",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getPlugin.md",
+      "title": "getPlugin",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getPluginByName.md",
+      "title": "getPluginByName",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getPluginCode.md",
+      "title": "getPluginCode",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getPublicIntegration.md",
+      "title": "getPublicIntegration",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getPublicIntegrationById.md",
+      "title": "getPublicIntegrationById",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getPublicWorkspace.md",
+      "title": "getPublicWorkspace",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getUpcomingInvoice.md",
+      "title": "getUpcomingInvoice",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getUsage.md",
+      "title": "getUsage",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getWorkspace.md",
+      "title": "getWorkspace",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getWorkspaceMember.md",
+      "title": "getWorkspaceMember",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/getWorkspaceQuota.md",
+      "title": "getWorkspaceQuota",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/introspect.md",
+      "title": "introspect",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listActivities.md",
+      "title": "listActivities",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listBotIssueEvents.md",
+      "title": "listBotIssueEvents",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listBotIssues.md",
+      "title": "listBotIssues",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listBots.md",
+      "title": "listBots",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listBotVersions.md",
+      "title": "listBotVersions",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listIntegrationApiKeys.md",
+      "title": "listIntegrationApiKeys",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listIntegrations.md",
+      "title": "listIntegrations",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listInterfaces.md",
+      "title": "listInterfaces",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listPersonalAccessTokens.md",
+      "title": "listPersonalAccessTokens",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listPlugins.md",
+      "title": "listPlugins",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listPublicIntegrations.md",
+      "title": "listPublicIntegrations",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listPublicWorkspaces.md",
+      "title": "listPublicWorkspaces",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listUsageActivity.md",
+      "title": "listUsageActivity",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listUsageActivityDaily.md",
+      "title": "listUsageActivityDaily",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listUsageHistory.md",
+      "title": "listUsageHistory",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listWorkspaceInvoices.md",
+      "title": "listWorkspaceInvoices",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listWorkspaceMembers.md",
+      "title": "listWorkspaceMembers",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listWorkspaceQuotas.md",
+      "title": "listWorkspaceQuotas",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listWorkspaces.md",
+      "title": "listWorkspaces",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/listWorkspaceUsages.md",
+      "title": "listWorkspaceUsages",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/requestIntegrationVerification.md",
+      "title": "requestIntegrationVerification",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/runVrl.md",
+      "title": "runVrl",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/setAccountPreference.md",
+      "title": "setAccountPreference",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/transferBot.md",
+      "title": "transferBot",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/updateAccount.md",
+      "title": "updateAccount",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/updateBot.md",
+      "title": "updateBot",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/updateIntegration.md",
+      "title": "updateIntegration",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/updateInterface.md",
+      "title": "updateInterface",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/updatePlugin.md",
+      "title": "updatePlugin",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/updateWorkspace.md",
+      "title": "updateWorkspace",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/updateWorkspaceMember.md",
+      "title": "updateWorkspaceMember",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/validateIntegrationCreation.md",
+      "title": "validateIntegrationCreation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/admin-api/openapi/validateIntegrationUpdate.md",
+      "title": "validateIntegrationUpdate",
+      "headings": []
+    },
+    {
+      "path": "api-reference/AGENTS.md",
+      "title": "API Reference Instructions",
+      "headings": [
+        "API Reference Instructions",
+        "Structure",
+        "OpenAPI stubs",
+        "Narrative pages",
+        "Examples and shared helpers",
+        "Verification"
+      ]
+    },
+    {
+      "path": "api-reference/authentication.md",
+      "title": "Authentication",
+      "headings": [
+        "Types of Tokens",
+        "1. Personal Access Token (PAT)",
+        "2. Bot Access Key",
+        "3. Integration Access Key",
+        "Authentication Methods",
+        "1. Authentication with the API",
+        "2. Authentication with the Client"
+      ]
+    },
+    {
+      "path": "api-reference/chat-api/introduction.md",
+      "title": "Chat API Introduction",
+      "headings": [
+        "Installation",
+        "Configuration",
+        "Getting Started",
+        "Authentication",
+        "How to sign your requests manually",
+        "Limitation to manual authentication",
+        "Real time",
+        "Server-Sent Events",
+        "Official JavaScript Client",
+        "Quotas/limits"
+      ]
+    },
+    {
+      "path": "api-reference/chat-api/openapi/addParticipant.md",
+      "title": "addParticipant",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/createConversation.md",
+      "title": "createConversation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/createEvent.md",
+      "title": "createEvent",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/createMessage.md",
+      "title": "createMessage",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/createUser.md",
+      "title": "createUser",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/deleteConversation.md",
+      "title": "deleteConversation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/deleteMessage.md",
+      "title": "deleteMessage",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/deleteUser.md",
+      "title": "deleteUser",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/getConversation.md",
+      "title": "getConversation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/getEvent.md",
+      "title": "getEvent",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/getMessage.md",
+      "title": "getMessage",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/getOrCreateConversation.md",
+      "title": "getOrCreateConversation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/getOrCreateUser.md",
+      "title": "getOrCreateUser",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/getParticipant.md",
+      "title": "getParticipant",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/getUser.md",
+      "title": "getUser",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/listConversations.md",
+      "title": "listConversations",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/listenConversation.md",
+      "title": "listenConversation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/listMessages.md",
+      "title": "listMessages",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/listParticipants.md",
+      "title": "listParticipants",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/removeParticipant.md",
+      "title": "removeParticipant",
+      "headings": []
+    },
+    {
+      "path": "api-reference/chat-api/openapi/updateUser.md",
+      "title": "updateUser",
+      "headings": []
+    },
+    {
+      "path": "api-reference/errors.md",
+      "title": "Errors",
+      "headings": [
+        "Error Response Types",
+        "Example JSON Responses:"
+      ]
+    },
+    {
+      "path": "api-reference/files-api/getting-started.md",
+      "title": "Getting started",
+      "headings": [
+        "To get started",
+        "Using cURL",
+        "List your bot's files",
+        "Using the Official TypeScript Client",
+        "Security",
+        "Access Policies",
+        "Permissions",
+        "Pricing",
+        "Quotas/Limits"
+      ]
+    },
+    {
+      "path": "api-reference/files-api/how-tos/creating-files.md",
+      "title": "Create files",
+      "headings": [
+        "Creating a file",
+        "In an Execute Card in your bot",
+        "Uploading from an existing URL",
+        "Uploading a binary file",
+        "In a custom script using the Botpress Client",
+        "In a custom script using an HTTP client",
+        "Add a file to a Knowledge Base",
+        "Creating a public file",
+        "Adding tags to a file"
+      ]
+    },
+    {
+      "path": "api-reference/files-api/how-tos/index-and-search-files.md",
+      "title": "Index and search files",
+      "headings": [
+        "Creating an indexed file",
+        "Supported file formats",
+        "Notes on indexing",
+        "Searching files",
+        "Using the search results for RAG"
+      ]
+    },
+    {
+      "path": "api-reference/files-api/how-tos/manage-files.md",
+      "title": "Manage files",
+      "headings": [
+        "Getting the file's metadata",
+        "Listing existing files of a bot",
+        "Filtering by tag values",
+        "Advanced tag filtering",
+        "`exists`",
+        "`not`",
+        "`in`",
+        "Pagination",
+        "Updating the file metadata",
+        "Updating file content",
+        "Deleting a file"
+      ]
+    },
+    {
+      "path": "api-reference/files-api/openapi/copyFile.md",
+      "title": "copyFile",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/createKnowledgeBase.md",
+      "title": "createKnowledgeBase",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/deleteFile.md",
+      "title": "deleteFile",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/deleteKnowledgeBase.md",
+      "title": "deleteKnowledgeBase",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/getFile.md",
+      "title": "getFile",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/listFilePassages.md",
+      "title": "listFilePassages",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/listFiles.md",
+      "title": "listFiles",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/listFileTags.md",
+      "title": "listFileTags",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/listFileTagValues.md",
+      "title": "listFileTagValues",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/listKnowledgeBases.md",
+      "title": "listKnowledgeBases",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/searchFiles.md",
+      "title": "searchFiles",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/updateFileMetadata.md",
+      "title": "updateFileMetadata",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/updateKnowledgeBase.md",
+      "title": "updateKnowledgeBase",
+      "headings": []
+    },
+    {
+      "path": "api-reference/files-api/openapi/upsertFile.md",
+      "title": "upsertFile",
+      "headings": []
+    },
+    {
+      "path": "api-reference/introduction.md",
+      "title": "Introduction",
+      "headings": [
+        "Chat API",
+        "Admin API",
+        "Files API",
+        "Tables API",
+        "Runtime API"
+      ]
+    },
+    {
+      "path": "api-reference/pagination.md",
+      "title": "Pagination",
+      "headings": [
+        "1. Pagination with API Query Parameters",
+        "2. Pagination with the Botpress Client",
+        "Using .collect() to Fetch Results",
+        "Using Async Generator with for await"
+      ]
+    },
+    {
+      "path": "api-reference/ratelimiting.md",
+      "title": "Rate limiting",
+      "headings": [
+        "Example Headers"
+      ]
+    },
+    {
+      "path": "api-reference/runtime-api/concepts.md",
+      "title": "Concepts",
+      "headings": [
+        "Bot",
+        "Integration",
+        "Authentication",
+        "Definitions and Instances",
+        "Message",
+        "Direction",
+        "User and Conversation ID",
+        "Tags",
+        "Built-in Message Types",
+        "Conversation",
+        "Tags",
+        "Channel",
+        "User",
+        "Tags",
+        "Name and Picture URL",
+        "Event",
+        "Direction",
+        "Associated IDs",
+        "Status",
+        "State",
+        "State Names",
+        "State Types",
+        "Tags",
+        "Actions",
+        "What's Next"
+      ]
+    },
+    {
+      "path": "api-reference/runtime-api/getting-started.md",
+      "title": "Getting Started",
+      "headings": [
+        "Using the Official TypeScript Client",
+        "Quotas/limits",
+        "Next Steps"
+      ]
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/addParticipant.md",
+      "title": "addParticipant",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/callAction.md",
+      "title": "callAction",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/configureIntegration.md",
+      "title": "configureIntegration",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/createConversation.md",
+      "title": "createConversation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/createEvent.md",
+      "title": "createEvent",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/createMessage.md",
+      "title": "createMessage",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/createTask.md",
+      "title": "createTask",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/createUser.md",
+      "title": "createUser",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/createWorkflow.md",
+      "title": "createWorkflow",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/deleteConversation.md",
+      "title": "deleteConversation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/deleteMessage.md",
+      "title": "deleteMessage",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/deleteTask.md",
+      "title": "deleteTask",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/deleteUser.md",
+      "title": "deleteUser",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/deleteWorkflow.md",
+      "title": "deleteWorkflow",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getConversation.md",
+      "title": "getConversation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getEvent.md",
+      "title": "getEvent",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getMessage.md",
+      "title": "getMessage",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getOrCreateConversation.md",
+      "title": "getOrCreateConversation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getOrCreateMessage.md",
+      "title": "getOrCreateMessage",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getOrCreateUser.md",
+      "title": "getOrCreateUser",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getOrCreateWorkflow.md",
+      "title": "getOrCreateWorkflow",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getOrSetState.md",
+      "title": "getOrSetState",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getParticipant.md",
+      "title": "getParticipant",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getState.md",
+      "title": "getState",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getTask.md",
+      "title": "getTask",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getUser.md",
+      "title": "getUser",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/getWorkflow.md",
+      "title": "getWorkflow",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/listConversations.md",
+      "title": "listConversations",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/listEvents.md",
+      "title": "listEvents",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/listMessages.md",
+      "title": "listMessages",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/listParticipants.md",
+      "title": "listParticipants",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/listTagValues.md",
+      "title": "listTagValues",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/listTasks.md",
+      "title": "listTasks",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/listUsers.md",
+      "title": "listUsers",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/listWorkflows.md",
+      "title": "listWorkflows",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/patchState.md",
+      "title": "patchState",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/removeParticipant.md",
+      "title": "removeParticipant",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/setState.md",
+      "title": "setState",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/setStateExpiry.md",
+      "title": "setStateExpiry",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/trackAnalytics.md",
+      "title": "trackAnalytics",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/updateConversation.md",
+      "title": "updateConversation",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/updateMessage.md",
+      "title": "updateMessage",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/updateTask.md",
+      "title": "updateTask",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/updateUser.md",
+      "title": "updateUser",
+      "headings": []
+    },
+    {
+      "path": "api-reference/runtime-api/openapi/updateWorkflow.md",
+      "title": "updateWorkflow",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/getting-started.md",
+      "title": "Getting Started",
+      "headings": [
+        "Using cURL",
+        "List your bot's tables",
+        "Using the Official TypeScript Client",
+        "Quotas/limits"
+      ]
+    },
+    {
+      "path": "api-reference/tables-api/openapi/createTable.md",
+      "title": "createTable",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/createTableRows.md",
+      "title": "createTableRows",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/deleteTable.md",
+      "title": "deleteTable",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/deleteTableRows.md",
+      "title": "deleteTableRows",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/duplicateTable.md",
+      "title": "duplicateTable",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/exportTable.md",
+      "title": "exportTable",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/findTableRows.md",
+      "title": "findTableRows",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/getOrCreateTable.md",
+      "title": "getOrCreateTable",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/getTable.md",
+      "title": "getTable",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/getTableJobs.md",
+      "title": "getTableJobs",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/getTableRow.md",
+      "title": "getTableRow",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/importTable.md",
+      "title": "importTable",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/listTables.md",
+      "title": "listTables",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/renameTableColumn.md",
+      "title": "renameTableColumn",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/updateTable.md",
+      "title": "updateTable",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/updateTableRows.md",
+      "title": "updateTableRows",
+      "headings": []
+    },
+    {
+      "path": "api-reference/tables-api/openapi/upsertTableRows.md",
+      "title": "upsertTableRows",
+      "headings": []
+    },
+    {
+      "path": "desk/introduction.md",
+      "title": "Introduction to Desk",
+      "headings": [
+        "What makes Desk different?",
+        "Integrations"
+      ]
+    },
+    {
+      "path": "get-started/configure-your-workspace.md",
+      "title": "Configure your workspace",
+      "headings": [
+        "Using multiple workspaces",
+        "Manage your agents",
+        "Create a new agent",
+        "Rename an agent",
+        "Enable Always Alive {<Tooltip tip=\"This feature requires a Botpress Plus plan or higher.\"><Badge stroke color=\"blue\">Plus</Badge></Tooltip>}",
+        "Copy an existing agent",
+        "Delete an agent",
+        "View deployed integrations",
+        "Track usage quotas",
+        "AI Spend",
+        "File Storage",
+        "Table Rows",
+        "Vector DB Storage",
+        "Incoming Messages & Events",
+        "Collaborators",
+        "Bot Count",
+        "Always Alive",
+        "Billing",
+        "Automatically purchase add-ons",
+        "FAQs",
+        "Manage roles {<Tooltip tip=\"This feature requires a Botpress Team plan or higher.\"><Badge stroke color=\"green\">Team</Badge></Tooltip>}",
+        "View workspace activity"
+      ]
+    },
+    {
+      "path": "get-started/introduction.md",
+      "title": "Welcome to Botpress",
+      "headings": [
+        "Get started"
+      ]
+    },
+    {
+      "path": "get-started/manage-your-agent/control-access.md",
+      "title": "Control access to your agent",
+      "headings": [
+        "Access control vs. roles"
+      ]
+    },
+    {
+      "path": "get-started/manage-your-agent/edit-appearance.md",
+      "title": "Edit appearance",
+      "headings": []
+    },
+    {
+      "path": "get-started/manage-your-agent/human-handoff.md",
+      "title": "Configure Human Handoff",
+      "headings": [
+        "Setup",
+        "Dashboard",
+        "View your tickets",
+        "Assign a ticket",
+        "Close a ticket",
+        "Testing"
+      ]
+    },
+    {
+      "path": "get-started/manage-your-agent/inspect.md",
+      "title": "Inspect behaviour",
+      "headings": [
+        "Logs",
+        "Custom logs",
+        "Events",
+        "Event data",
+        "Quota",
+        "Files",
+        "Inspect file data",
+        "View a file",
+        "Download a file",
+        "Delete a file",
+        "Quota",
+        "Issues"
+      ]
+    },
+    {
+      "path": "get-started/manage-your-agent/knowledge.md",
+      "title": "Add knowledge sources",
+      "headings": [
+        "Tables",
+        "Knowledge Bases",
+        "Manage website indexing",
+        "Configure in Studio",
+        "Storage"
+      ]
+    },
+    {
+      "path": "get-started/manage-your-agent/monitor.md",
+      "title": "Monitor performance",
+      "headings": [
+        "Conversations",
+        "Message data",
+        "AI insights {<Badge color=\"orange\">BETA</Badge>}",
+        "Users",
+        "Analytics"
+      ]
+    },
+    {
+      "path": "get-started/manage-your-agent/preview.md",
+      "title": "Preview",
+      "headings": [
+        "Test your agent",
+        "Styling"
+      ]
+    },
+    {
+      "path": "get-started/quick-start.md",
+      "title": "Quickstart",
+      "headings": [
+        "Step 1: Build your bot",
+        "Step 2: Fine-tune your bot (Optional)",
+        "Appearance and style",
+        "Behaviour",
+        "Step 3: Deploy your bot"
+      ]
+    },
+    {
+      "path": "index.md",
+      "title": "Welcome to Botpress",
+      "headings": []
+    },
+    {
+      "path": "integrations/get-started/botpress-hub.md",
+      "title": "Botpress Hub",
+      "headings": [
+        "Access Botpress Hub",
+        "Install an integration",
+        "Configure your integration"
+      ]
+    },
+    {
+      "path": "integrations/get-started/introduction.md",
+      "title": "Introduction to integrations",
+      "headings": [
+        "Get Started",
+        "Popular integrations"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/AGENTS.md",
+      "title": "Integration Guides Instructions",
+      "headings": [
+        "Integration Guides Instructions",
+        "Common page shape",
+        "Editing rules",
+        "Integration key conventions",
+        "Generated snippet boundary",
+        "External assets and components",
+        "Verification"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/apollo.md",
+      "title": "Apollo",
+      "headings": [
+        "Setup",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/asana.md",
+      "title": "Asana",
+      "headings": [
+        "Prerequisites",
+        "Setting up the Asana integration in Botpress",
+        "Setting up Asana",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/attio.md",
+      "title": "Attio",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/bamboohr.md",
+      "title": "BambooHR",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/canny.md",
+      "title": "Canny",
+      "headings": [
+        "Setup",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/chat.md",
+      "title": "Chat",
+      "headings": []
+    },
+    {
+      "path": "integrations/integration-guides/chatwoot.md",
+      "title": "Chatwoot",
+      "headings": [
+        "Setup",
+        "Step 1: Install the integration in Botpress",
+        "Step 2: Get your credentials from Chatwoot",
+        "Step 3: Configure your webhook in Chatwoot."
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/conversation-analyzer.md",
+      "title": "Conversation Analyzer",
+      "headings": [
+        "Install",
+        "Analyze",
+        "Reinforcement Learning",
+        "How It Works",
+        "Continuous Improvement"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/github.md",
+      "title": "GitHub",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/gmail.md",
+      "title": "Gmail",
+      "headings": [
+        "Setup",
+        "Using the integration",
+        "Limitations",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/googlecalendar.md",
+      "title": "Google Calendar",
+      "headings": [
+        "Setup",
+        "Limitations",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/gsheets.md",
+      "title": "Google Sheets",
+      "headings": [
+        "Setup",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/hitl.md",
+      "title": "Human-in-the-Loop (HITL)",
+      "headings": [
+        "Setup",
+        "Step 1: Install the HITL integration",
+        "Step 2: Install the HITL plugin",
+        "Step 3: Add the Start HITL card to your Workflow"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/hubspot.md",
+      "title": "HubSpot",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/hunter.md",
+      "title": "Hunter",
+      "headings": [
+        "Setup",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/improvement.md",
+      "title": "Improvement",
+      "headings": [
+        "Install",
+        "Store Iterations",
+        "Provide Feedback"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/instagram.md",
+      "title": "Instagram",
+      "headings": [
+        "Setup",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/intercom.md",
+      "title": "Intercom",
+      "headings": [
+        "Introduction",
+        "Prerequisites",
+        "Setting up the Intercom integration in Botpress",
+        "Setting up Intercom",
+        "Creating an App",
+        "Getting the Admin ID",
+        "Setting up the Webhook",
+        "Adding a Default conversation Assignee",
+        "Finalizing the configuration",
+        "Additional options",
+        "Get User Email",
+        "Unassign a Conversation:"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/introduction.md",
+      "title": "Functional Integrations",
+      "headings": []
+    },
+    {
+      "path": "integrations/integration-guides/klaviyo.md",
+      "title": "Klaviyo",
+      "headings": [
+        "Setup",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/knowledge-base-optimization.md",
+      "title": "Knowledge Base Optimization",
+      "headings": [
+        "Install",
+        "Optimize",
+        "Test",
+        "Before optimizing",
+        "After optimizing"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/line.md",
+      "title": "Line",
+      "headings": [
+        "Prerequisites",
+        "Setting up the LINE integration in Botpress",
+        "Setting up Line",
+        "Channel Access Token",
+        "Channel Secret",
+        "Finalizing Channel Configuration",
+        "Content Types Mapping",
+        "From Botpress to LINE",
+        "From LINE to Botpress",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/loops.md",
+      "title": "Loops",
+      "headings": [
+        "Setup",
+        "Step 1: Install the integration in Botpress",
+        "Step 2: Configure the webhook in Loops",
+        "Step 3: Create a Loops API key",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/mailerlite.md",
+      "title": "MailerLite",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers",
+        "Troubleshooting"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/messenger.md",
+      "title": "Messenger and Facebook",
+      "headings": [
+        "Setup",
+        "Options",
+        "Get user profile",
+        "Download media",
+        "Downloaded media expiry",
+        "Replying to comments in DM",
+        "Step 1: Check where the conversation started",
+        "Step 2: Reply to the user's comment",
+        "Step 3: Start a DM conversation from the comment",
+        "Cards",
+        "Tags",
+        "Message ID",
+        "Recipient ID",
+        "Sender ID",
+        "Conversation ID",
+        "User ID"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/mintlify.md",
+      "title": "Mintlify",
+      "headings": [
+        "Setup",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/notion.md",
+      "title": "Notion",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/pipedrive.md",
+      "title": "Pipedrive",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Troubleshooting"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/plus-apify.md",
+      "title": "Apify (Advanced Website Crawler)",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/plus-email-notifier.md",
+      "title": "Email Notifier",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/plus-google-analytics.md",
+      "title": "Google Analytics",
+      "headings": [
+        "Setup",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/plus-persat.md",
+      "title": "Persat",
+      "headings": [
+        "Setup",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/slack.md",
+      "title": "Slack",
+      "headings": [
+        "Setup",
+        "Options",
+        "Custom display name / avatar",
+        "Typing indicator emoji",
+        "Reply threading",
+        "Limitations",
+        "API rate limits",
+        "Rich text processing",
+        "Cards",
+        "Triggers",
+        "Tags",
+        "Slack conversation ID",
+        "Slack thread ID",
+        "Slack user ID",
+        "Slack message ID"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/sunshine-conversations/introduction.md",
+      "title": "Sunshine Conversations",
+      "headings": [
+        "Prerequisites",
+        "Setup in Botpress",
+        "Setup in Sunshine Conversations",
+        "Smooch App",
+        "Configuration",
+        "App ID",
+        "Key ID and Key Secret",
+        "Webhook Secret",
+        "Save Configuration",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/sunshine-conversations/zendesk-messaging.md",
+      "title": "Zendesk Messaging",
+      "headings": [
+        "Prerequisites",
+        "Setup in Botpress",
+        "Setup in Zendesk",
+        "Configure the Webhook",
+        "Configure the API Credentials",
+        "Save Configuration"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/teams.md",
+      "title": "Microsoft Teams",
+      "headings": [
+        "Setup",
+        "Step 1: Create an Azure app registration",
+        "Step 2: Setup in Botpress",
+        "Step 3: Create a Microsoft bot",
+        "Step 4: Create a Teams app",
+        "Step 5: Publish the bot to your organization",
+        "Troubleshooting",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/telegram.md",
+      "title": "Telegram",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Tags",
+        "Telegram conversation ID",
+        "Telegram user ID",
+        "Telegram message ID"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/trello.md",
+      "title": "Trello",
+      "headings": [
+        "Prerequisites",
+        "Setup in Botpress",
+        "Setup in Trello",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/twilio.md",
+      "title": "Twilio",
+      "headings": [
+        "Prerequisites",
+        "Setup in Botpress",
+        "Setup in Twilio",
+        "Account SID and Auth Token",
+        "Save Configuration",
+        "Webhook Configuration"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/viber.md",
+      "title": "Viber",
+      "headings": [
+        "Prerequisites",
+        "Setup in Botpress",
+        "Setup in Viber"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/vonage.md",
+      "title": "Vonage",
+      "headings": [
+        "Prerequisites",
+        "Setup in Botpress",
+        "Setup in Vonage",
+        "API credentials",
+        "Save Configuration",
+        "Webhook Configuration",
+        "Sandbox",
+        "Cards"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/webhook.md",
+      "title": "Webhook",
+      "headings": [
+        "Setup",
+        "Install the integration",
+        "Configure the integration",
+        "Send data to your webhook",
+        "Use webhook data in Studio",
+        "Read the payload",
+        "Payload size limit",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/whatsapp/introduction.md",
+      "title": "WhatsApp Setup",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers",
+        "Troubleshooting"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/whatsapp/mapping/botpress-to-whatsapp.md",
+      "title": "Mapping from Botpress to WhatsApp",
+      "headings": [
+        "Overview",
+        "Choices",
+        "Labels",
+        "Character Limit",
+        "Cards",
+        "Links",
+        "Reply Button",
+        "Stickers",
+        "Files",
+        "Carousels"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/whatsapp/mapping/whatsapp-to-botpress.md",
+      "title": "Mapping from WhatsApp to Botpress",
+      "headings": [
+        "Overview",
+        "Read data from a payload",
+        "Get raw file contents",
+        "From WhatsApp API",
+        "Tags",
+        "Phone number",
+        "Phone number ID",
+        "Check if message is reply"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/whatsapp/whatsapp-start-proactively.md",
+      "title": "Start a WhatsApp conversation proactively",
+      "headings": [
+        "Setup",
+        "Access the Conversation ID",
+        "Create the conversation from code"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/workable.md",
+      "title": "Workable",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/zapier.md",
+      "title": "Zapier",
+      "headings": [
+        "Prerequisites",
+        "Setting up the Zapier integration in Botpress",
+        "Setting up a Zapier workflow",
+        "Using Botpress to trigger a Zapier workflow",
+        "Using Zapier to trigger an action in your Botpress bot",
+        "Testing your Zapier integration",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/integration-guides/zendesk.md",
+      "title": "Zendesk",
+      "headings": [
+        "Setup",
+        "Cards",
+        "Triggers"
+      ]
+    },
+    {
+      "path": "integrations/sdk/bots-as-code.md",
+      "title": "Bots-as-code",
+      "headings": [
+        "1. Install The Botpress CLI",
+        "2. Log in to Botpress",
+        "3. Initialize a New Bot",
+        "4. Install Dependencies and Build",
+        "5. Browse the Bot Files",
+        "6. Install the Chat Integration",
+        "7. Implement a message handlers",
+        "8. Deploy the Bot",
+        "9. Chat with your bot"
+      ]
+    },
+    {
+      "path": "integrations/sdk/cli-reference.md",
+      "title": "CLI reference",
+      "headings": [
+        "Global flags",
+        "Commands",
+        "`login`",
+        "`logout`",
+        "`init`",
+        "`generate`",
+        "`build`",
+        "`bundle`",
+        "`serve`",
+        "`dev`",
+        "`deploy`",
+        "`add`",
+        "`read`",
+        "`lint`",
+        "`chat`",
+        "`bots`",
+        "`create`",
+        "`list`",
+        "`get`",
+        "`delete`",
+        "`integrations`",
+        "`list`",
+        "`get`",
+        "`delete`",
+        "`interfaces`",
+        "`list`",
+        "`get`",
+        "`delete`",
+        "`plugins`",
+        "`list`",
+        "`get`",
+        "`delete`",
+        "`profiles`",
+        "`list`",
+        "`active`",
+        "`use`"
+      ]
+    },
+    {
+      "path": "integrations/sdk/installation.md",
+      "title": "Installation",
+      "headings": []
+    },
+    {
+      "path": "integrations/sdk/integration/concepts.md",
+      "title": "Integrations Concepts",
+      "headings": [
+        "Configuration",
+        "Provide multiple schemas",
+        "Events",
+        "Actions",
+        "Channels",
+        "States",
+        "Tags",
+        "Secrets",
+        "What's Next?"
+      ]
+    },
+    {
+      "path": "integrations/sdk/integration/enable-oauth.md",
+      "title": "Enable OAuth",
+      "headings": [
+        "Setup",
+        "Use global secrets",
+        "What's Next?"
+      ]
+    },
+    {
+      "path": "integrations/sdk/integration/getting-started.md",
+      "title": "Get started",
+      "headings": [
+        "1. Install The Botpress CLI",
+        "2. Log in to Botpress",
+        "3. Initialize a New Integration",
+        "4. Install Dependencies and Build",
+        "5. Browse the Integration Files",
+        "6. Update the Code to Remove Errors",
+        "7. Deploy the Integration",
+        "8. Try Out Your Integration in Botpress Studio",
+        "What's Next?"
+      ]
+    },
+    {
+      "path": "integrations/sdk/integration/messaging.md",
+      "title": "Integration for Messaging Channels",
+      "headings": [
+        "How It Works",
+        "Connect Your Own Channels",
+        "Integration Definition",
+        "Integration Implementation",
+        "What's Next?"
+      ]
+    },
+    {
+      "path": "integrations/sdk/integration/publish-your-integration-on-botpress-hub.md",
+      "title": "Publish your integration on Botpress Hub",
+      "headings": [
+        "Publish your integration",
+        "Your workspace profile on Botpress Hub",
+        "Your integration's public information",
+        "Your integration's logic",
+        "Submitting your integration for verification"
+      ]
+    },
+    {
+      "path": "integrations/sdk/integration/use-your-own-llm.md",
+      "title": "Use your own LLM",
+      "headings": []
+    },
+    {
+      "path": "integrations/sdk/interface/concepts/entities.md",
+      "title": "Generic Entities",
+      "headings": [
+        "Overview",
+        "Example: `listable` interface",
+        "Interface Definition",
+        "GitHub integration implementation",
+        "Slack integration implementation"
+      ]
+    },
+    {
+      "path": "integrations/sdk/interface/how-tos/add-and-implement.md",
+      "title": "How to implement an interface in your integration",
+      "headings": [
+        "Finding the interface to implement",
+        "Adding the interface as a dependency",
+        "Adding a helper build script",
+        "Adding the interface to your integration definition file",
+        "Next steps"
+      ]
+    },
+    {
+      "path": "integrations/sdk/interface/how-tos/implementing-file-sync.md",
+      "title": "Implementing unidirectional file synchronization in an integration",
+      "headings": [
+        "Filesystem abstraction",
+        "Terminology",
+        "External service requirements",
+        "Updating your `package.json` file",
+        "Finding the current interface version",
+        "Adding the interface as a dependency",
+        "Adding a helper build script",
+        "Editing your integration definition file",
+        "Adding the interface to your integration definition file",
+        "Configuring the interface",
+        "Renaming actions",
+        "Renaming events",
+        "Implementing the interface",
+        "Implementing the actions",
+        "Implementing `listItemsInFolder`",
+        "Implementing `transferFileToBotpress`",
+        "Implementing real-time sync",
+        "Implementing `fileCreated`",
+        "Implementing `fileUpdated`",
+        "Implementing `fileDeleted`",
+        "Implementing `folderDeletedRecursive`",
+        "Implementing `aggregateFileChanges`"
+      ]
+    },
+    {
+      "path": "integrations/sdk/interface/how-tos/implementing-hitl.md",
+      "title": "Implementing Human in the loop (HITL) in an integration",
+      "headings": [
+        "Terminology",
+        "External service requirements",
+        "Updating your `package.json` file",
+        "Finding the current interface version",
+        "Adding the interface as a dependency",
+        "Adding a helper build script",
+        "Editing your integration definition file",
+        "Adding the interface to your integration definition file",
+        "Configuring the interface",
+        "Renaming actions",
+        "Renaming events",
+        "Renaming channels",
+        "Implementing the interface",
+        "Implementing the actions",
+        "Implementing `createUser`",
+        "Implementing `startHitl`",
+        "Relaying the conversation history",
+        "User1 said:",
+        "Bot replied:",
+        "Adding extra parameters to the `startHitl` action",
+        "Implementing `stopHitl`",
+        "Implementing the channel",
+        "Implementing the events",
+        "Incoming messages",
+        "Implementing `hitlAssigned`",
+        "Implementing `hitlStopped`"
+      ]
+    },
+    {
+      "path": "integrations/sdk/interface/introduction.md",
+      "title": "Introduction to interfaces",
+      "headings": [
+        "Overview",
+        "Interface Definition",
+        "Key Components of Interface Definitions",
+        "Events",
+        "Actions",
+        "Channels",
+        "Entities",
+        "Component Renaming",
+        "Benefits of Interfaces"
+      ]
+    },
+    {
+      "path": "integrations/sdk/overview.md",
+      "title": "Overview",
+      "headings": [
+        "Key components",
+        "Integrations",
+        "Interfaces",
+        "Bots",
+        "Plugins",
+        "The HITL system",
+        "Recommendations"
+      ]
+    },
+    {
+      "path": "snippets/AGENTS.md",
+      "title": "Snippets Instructions",
+      "headings": [
+        "Snippets Instructions",
+        "Snippet types",
+        "Editing rules",
+        "Verification"
+      ]
+    },
+    {
+      "path": "snippets/api-payload-limits.md",
+      "title": "api-payload-limits",
+      "headings": []
+    },
+    {
+      "path": "snippets/definition-list.md",
+      "title": "definition-list",
+      "headings": []
+    },
+    {
+      "path": "snippets/icons/plugins/file-synchronizer.md",
+      "title": "file-synchronizer",
+      "headings": []
+    },
+    {
+      "path": "snippets/icons/plugins/hitl.md",
+      "title": "hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/image.md",
+      "title": "image",
+      "headings": []
+    },
+    {
+      "path": "snippets/incoming-event.md",
+      "title": "incoming-event",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/airtable.md",
+      "title": "airtable",
+      "headings": [
+        "Create Record",
+        "Create Table",
+        "Get Table Records",
+        "List Records",
+        "Update Record",
+        "Update Table"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/anthropic.md",
+      "title": "anthropic",
+      "headings": [
+        "Generate Content",
+        "List Language Models"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/apollo.md",
+      "title": "apollo",
+      "headings": [
+        "Bulk Enrich People",
+        "Create Contact",
+        "Enrich Person",
+        "Search Contacts",
+        "Update Contact"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/asana.md",
+      "title": "asana",
+      "headings": [
+        "Add Comment to Task",
+        "Create Task",
+        "Find User",
+        "Update Task"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/attio.md",
+      "title": "attio",
+      "headings": [
+        "Create Record",
+        "Get Object",
+        "Get Record",
+        "List Attributes",
+        "List Objects",
+        "List Records",
+        "Update Record"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/bamboohr.md",
+      "title": "bamboohr",
+      "headings": [
+        "Get Company Info",
+        "Get Basic Info",
+        "Get Custom Info",
+        "List Employees"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/bigcommerce.md",
+      "title": "bigcommerce",
+      "headings": [
+        "Sync Products"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/browser.md",
+      "title": "browser",
+      "headings": [
+        "Browse Pages",
+        "Capture Screenshot",
+        "Discover Website URLs",
+        "Get Website Logo",
+        "Web Search"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/calcom.md",
+      "title": "calcom",
+      "headings": [
+        "Book an Event",
+        "Generate a link",
+        "Get Available Time Slots",
+        "Get Event Types"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/calendly.md",
+      "title": "calendly",
+      "headings": [
+        "Schedule Calendly Event"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/canny.md",
+      "title": "canny",
+      "headings": [
+        "Create Comment",
+        "Create or Update User",
+        "Create Post",
+        "Delete Comment",
+        "Delete Post",
+        "Get Comment",
+        "Get Post",
+        "List Boards",
+        "List Comments",
+        "List Posts",
+        "List Users",
+        "Update Post"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/cerebras.md",
+      "title": "cerebras",
+      "headings": [
+        "Generate Content",
+        "List Language Models"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/charts.md",
+      "title": "charts",
+      "headings": [
+        "Bar Chart",
+        "Bubble Chart",
+        "Doughnut Chart",
+        "Horizontal Bar Chart",
+        "Line Plot",
+        "Pie Chart",
+        "Radar Chart",
+        "Scatter Plot"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/chat.md",
+      "title": "chat",
+      "headings": [
+        "Send Custom Event"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/clickup.md",
+      "title": "clickup",
+      "headings": [
+        "Create a task",
+        "Delete a task",
+        "Get members of a list",
+        "Update a task"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/confluence.md",
+      "title": "confluence",
+      "headings": [
+        "Create Page",
+        "Delete Page",
+        "Get Page",
+        "Update Page"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/dalle.md",
+      "title": "dalle",
+      "headings": [
+        "generate Image"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/dropbox.md",
+      "title": "dropbox",
+      "headings": [
+        "Copy Item",
+        "Upload File",
+        "Create Folder",
+        "Delete Item",
+        "Download File",
+        "Download Folder",
+        "List items in a folder",
+        "Move Item",
+        "Search Items"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/email.md",
+      "title": "email",
+      "headings": [
+        "Get emails",
+        "List emails",
+        "Send Email",
+        "Sync Emails"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/feature-base.md",
+      "title": "feature-base",
+      "headings": [
+        "Create a post",
+        "Delete post",
+        "Get a board",
+        "Get Comments",
+        "List boards",
+        "List posts",
+        "Update post"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/fireworks-ai.md",
+      "title": "fireworks-ai",
+      "headings": [
+        "Generate Content",
+        "List Language Models",
+        "List Speech To Text Models",
+        "Transcribe Audio"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/freshchat.md",
+      "title": "freshchat",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/github.md",
+      "title": "github",
+      "headings": [
+        "Find Target"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/gmail.md",
+      "title": "gmail",
+      "headings": [
+        "Change Message Labels",
+        "Create Draft",
+        "Create Label",
+        "Delete Draft",
+        "Delete Label",
+        "Delete Message",
+        "Get Draft",
+        "Get Label",
+        "Get Message Attachment",
+        "Get Message Attachment From Mail",
+        "Get Thread",
+        "List Drafts",
+        "List Labels",
+        "List Threads",
+        "Send Draft",
+        "Trash Message",
+        "Trash Thread",
+        "Untrash Message",
+        "Untrash Thread",
+        "Update Draft",
+        "Update Label"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/google-ai.md",
+      "title": "google-ai",
+      "headings": [
+        "Generate Content",
+        "List Language Models"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/googlecalendar.md",
+      "title": "googlecalendar",
+      "headings": [
+        "Check Availability",
+        "Create Event",
+        "Delete Event",
+        "List Events",
+        "Update Event"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/googledrive.md",
+      "title": "googledrive",
+      "headings": [
+        "Create File",
+        "Delete File",
+        "Download file data",
+        "List Files",
+        "List folders",
+        "Read File",
+        "Sync Channels",
+        "Update File",
+        "Upload file data"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/groq.md",
+      "title": "groq",
+      "headings": [
+        "Generate Content",
+        "List Language Models",
+        "List Speech To Text Models",
+        "Transcribe Audio"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/gsheets.md",
+      "title": "gsheets",
+      "headings": [
+        "Add Sheet",
+        "Append Values",
+        "Clear Values",
+        "Create Named Range in Sheet",
+        "Delete Rows",
+        "Delete Sheet",
+        "Find Row (First Match)",
+        "Find Rows",
+        "Get All Sheets in Spreadsheet",
+        "Get Info of a SpreadSheet",
+        "Get Named Ranges",
+        "Get Protected Ranges",
+        "Get Row",
+        "Get Values",
+        "Insert Row at Index",
+        "Move Sheet Horizontally",
+        "Protect Named Range",
+        "Rename Sheet",
+        "Set Sheet Visibility",
+        "Set Values",
+        "Unprotect Range",
+        "Update Row",
+        "Upsert Row"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/hitl.md",
+      "title": "hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/hubspot.md",
+      "title": "hubspot",
+      "headings": [
+        "Create Contact",
+        "Create Deal",
+        "Create Lead",
+        "Create Ticket",
+        "Delete Contact",
+        "Delete Deal",
+        "Delete Lead",
+        "Get Contact",
+        "Get Deal",
+        "Get Lead",
+        "List Contacts",
+        "Search Company",
+        "Search Contact",
+        "Search Deal",
+        "Search Lead",
+        "Update Contact",
+        "Update Deal",
+        "Update Lead"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/hunter.md",
+      "title": "hunter",
+      "headings": [
+        "Create Lead",
+        "Create or update Lead",
+        "Delete Lead",
+        "Get Leads",
+        "Retrieve Lead",
+        "Update Lead"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/instagram.md",
+      "title": "instagram",
+      "headings": [
+        "Get or Create a Conversation",
+        "Get or Create a User"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/intercom.md",
+      "title": "intercom",
+      "headings": [
+        "Get or Create a Conversation",
+        "Get or Create a User"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/klaviyo.md",
+      "title": "klaviyo",
+      "headings": [
+        "Create Profile",
+        "Get Profile",
+        "Get Profiles",
+        "Subscribe Profiles",
+        "Update Profile"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/line.md",
+      "title": "line",
+      "headings": [
+        "Get or Create a Conversation",
+        "Get or Create a User"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/linear.md",
+      "title": "linear",
+      "headings": [
+        "Create Issue",
+        "Delete Issue",
+        "Find Target",
+        "Get Issue",
+        "Get User Profile",
+        "Issue Delete",
+        "Issue List",
+        "List Issues",
+        "List Teams",
+        "List Users",
+        "Mark Issue as Duplicate",
+        "Update Issue"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/loops.md",
+      "title": "loops",
+      "headings": [
+        "Send Transactional Email"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/mailchimp.md",
+      "title": "mailchimp",
+      "headings": [
+        "Add Customer Profile to Campaign",
+        "Add Customer Profile to List/Audience",
+        "Get All Campaigns",
+        "Get All Email Lists/Audiences",
+        "Mass Mailing of the Campaign"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/mailerlite.md",
+      "title": "mailerlite",
+      "headings": [
+        "Delete Subscriber",
+        "Fetch Subscriber",
+        "Upsert Subscriber"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/make.md",
+      "title": "make",
+      "headings": [
+        "Send Data"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/messenger.md",
+      "title": "messenger",
+      "headings": [
+        "Get or Create a Conversation",
+        "Get or Create a User",
+        "Start DM Conversation from Comment"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/mintlify.md",
+      "title": "mintlify",
+      "headings": [
+        "Create Agent job",
+        "Get Agent Job by ID",
+        "Get All Agent Jobs"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/mistral-ai.md",
+      "title": "mistral-ai",
+      "headings": [
+        "Generate Content",
+        "List Language Models"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/monday.md",
+      "title": "monday",
+      "headings": [
+        "Create Item"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/notion.md",
+      "title": "notion",
+      "headings": [
+        "Add Comment",
+        "Append Blocks to Page",
+        "Create Page",
+        "Delete Block",
+        "Get Data Source",
+        "Get Database",
+        "Get Page",
+        "Get Page Content",
+        "Search by Title",
+        "Update Page Properties"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/openai.md",
+      "title": "openai",
+      "headings": [
+        "Generate Content",
+        "Generate Image",
+        "Generate Speech",
+        "List Image Models",
+        "List Language Models",
+        "List Speech To Text Models",
+        "Transcribe Audio"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/pdf-generator.md",
+      "title": "pdf-generator",
+      "headings": [
+        "HTML to PDF",
+        "Markdown to PDF"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/pipedrive.md",
+      "title": "pipedrive",
+      "headings": [
+        "Add Person",
+        "Find Person",
+        "Update Person"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/resend.md",
+      "title": "resend",
+      "headings": [
+        "Send Email"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/sendgrid.md",
+      "title": "sendgrid",
+      "headings": [
+        "Send Email"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/slack.md",
+      "title": "slack",
+      "headings": [
+        "Add Reaction",
+        "Find Target",
+        "Get User Profile",
+        "Retrieve Message",
+        "Start Channel Conversation",
+        "Start DM Conversation",
+        "Sync Members",
+        "Update Channel Topic"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/stripe.md",
+      "title": "stripe",
+      "headings": [
+        "Create Customer",
+        "Create Or Retrieve Customer",
+        "Create Payment Link",
+        "Create Subscription Payment Link",
+        "Deactivate Payment Link",
+        "Find Payment Link",
+        "List Customers By Email",
+        "List Payment Links",
+        "List Product Prices",
+        "Retrieve Customer By ID",
+        "Search Customers By Fields"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/sunco.md",
+      "title": "sunco",
+      "headings": [
+        "Get or Create a Conversation",
+        "Get or Create a User"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/teams.md",
+      "title": "teams",
+      "headings": [
+        "Start DM Conversation"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/telegram.md",
+      "title": "telegram",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/todoist.md",
+      "title": "todoist",
+      "headings": [
+        "Change Task Priority",
+        "Create New Task",
+        "Get All Projects",
+        "Get All Sections",
+        "Get All Tasks",
+        "Get Project ID",
+        "Get Task ID"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/trello.md",
+      "title": "trello",
+      "headings": [
+        "Add card comment",
+        "Board List",
+        "Board Member List",
+        "Board Member Read",
+        "Board Read",
+        "Card Create",
+        "Card Delete",
+        "Card List",
+        "Card Member List",
+        "Card Member Read",
+        "Card Read",
+        "Card Update",
+        "Create new card",
+        "Get all board members",
+        "Get all boards",
+        "Get all card members",
+        "Get board by ID",
+        "Get members by name",
+        "Get boards by name",
+        "Get card by ID",
+        "Find cards by name name",
+        "Get cards in list",
+        "Get list by ID",
+        "Get lists by name",
+        "Get lists in board",
+        "Get member by ID or username",
+        "List List",
+        "List Read",
+        "Move card down",
+        "Move card to another list",
+        "Move card up",
+        "Update card"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/twilio.md",
+      "title": "twilio",
+      "headings": [
+        "Get or create user",
+        "Start proactive conversation"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/vonage.md",
+      "title": "vonage",
+      "headings": [
+        "Get or create user",
+        "Start proactive conversation"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/webchat.md",
+      "title": "webchat",
+      "headings": [
+        "Configure Webchat",
+        "Send Custom Event",
+        "Get or Create a User",
+        "Get User Data",
+        "Hide Webchat",
+        "Show Webchat",
+        "Toggle Webchat"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/webflow.md",
+      "title": "webflow",
+      "headings": [
+        "Create Collection",
+        "Create Collection item(s)",
+        "Delete Collection",
+        "Delete Item(s)",
+        "Get Collection Details",
+        "Get Collection Item",
+        "List Collections",
+        "List Collection Items",
+        "Publish Item(s)",
+        "Unpublish Live Item(s)",
+        "Update Item(s)"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/whatsapp.md",
+      "title": "whatsapp",
+      "headings": [
+        "Send Template Message",
+        "Start Conversation"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/workable.md",
+      "title": "workable",
+      "headings": [
+        "Create candidate in job",
+        "Create candidate in talent pool",
+        "Get candidate",
+        "Get job questions",
+        "List candidates",
+        "Update candidate"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/zapier.md",
+      "title": "zapier",
+      "headings": [
+        "Send to Zapier"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/zendesk.md",
+      "title": "zendesk",
+      "headings": [
+        "Call API",
+        "Close ticket",
+        "Create Ticket",
+        "Find Customer",
+        "Get ticket",
+        "List Agents",
+        "Sync Knowledge Base"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/botpress/zoho.md",
+      "title": "zoho",
+      "headings": [
+        "Create Appointment",
+        "Delete Appointment",
+        "Delete Record",
+        "Get Appointment By ID",
+        "Get Appointments",
+        "Get File",
+        "Get Organization Details",
+        "Get Record By ID",
+        "Get Records",
+        "Get Users",
+        "Insert Record",
+        "Make API Call",
+        "Search Records",
+        "Send Mail",
+        "Update Appointment",
+        "Update Record",
+        "Upload File"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-apify.md",
+      "title": "plus-apify",
+      "headings": [
+        "Get Run Status",
+        "Start Crawler Run",
+        "Sync Run Results"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-brevo-hitl.md",
+      "title": "plus-brevo-hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-chatwoot.md",
+      "title": "plus-chatwoot",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-email-notifier.md",
+      "title": "plus-email-notifier",
+      "headings": [
+        "Send Email"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-go-high-level.md",
+      "title": "plus-go-high-level",
+      "headings": [
+        "Create Appointment",
+        "Create Contact",
+        "Create Opportunity",
+        "Delete Contact",
+        "Delete Event",
+        "Delete Opportunity",
+        "Get Appointment",
+        "Get Calendar Events",
+        "Get Contact",
+        "Get Contacts By Business Id",
+        "Get Opportunity",
+        "Get Order By ID",
+        "List Orders",
+        "Make API Call",
+        "Update Appointment",
+        "Update Contact",
+        "Update Opportunity",
+        "Update Opportunity Status",
+        "Upsert Contact",
+        "Upsert Opportunity"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-google-analytics.md",
+      "title": "plus-google-analytics",
+      "headings": [
+        "Track Event",
+        "Track Node",
+        "Update User Profile"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-google-sheets.md",
+      "title": "plus-google-sheets",
+      "headings": [
+        "Sync KB"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-hitl-api.md",
+      "title": "plus-hitl-api",
+      "headings": [
+        "Create User",
+        "Start Hitl",
+        "Stop Hitl"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-hubspot-help-desk-hitl.md",
+      "title": "plus-hubspot-help-desk-hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-hubspot-hitl.md",
+      "title": "plus-hubspot-hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-huggingface.md",
+      "title": "plus-huggingface",
+      "headings": [
+        "Generate Content",
+        "List Language Models"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-intercom-hitl.md",
+      "title": "plus-intercom-hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-jira.md",
+      "title": "plus-jira",
+      "headings": [
+        "Add Comment To Issue",
+        "Find User",
+        "New Issue",
+        "Update Issue"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-klaviyo.md",
+      "title": "plus-klaviyo",
+      "headings": [
+        "Create Profile",
+        "Get Profile",
+        "Get Profiles",
+        "Subscribe Profiles",
+        "Update Profile"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-livechat-hitl.md",
+      "title": "plus-livechat-hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-magento2.md",
+      "title": "plus-magento2",
+      "headings": [
+        "Get Products",
+        "Get Stock Item",
+        "Sync Products to Botpress Table"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-mailerlite.md",
+      "title": "plus-mailerlite",
+      "headings": [
+        "Delete Subscriber",
+        "Fetch Subscriber",
+        "Upsert Subscriber"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-mixpanel.md",
+      "title": "plus-mixpanel",
+      "headings": [
+        "Track Event",
+        "Update User Profile"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-persat.md",
+      "title": "plus-persat",
+      "headings": [
+        "Create Client",
+        "Get Client",
+        "Submit Form",
+        "Update Client"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-salesforce.md",
+      "title": "plus-salesforce",
+      "headings": [
+        "Create Case",
+        "Create Contact",
+        "Create Lead",
+        "Make API Request",
+        "Search Cases",
+        "Search Contacts",
+        "Search Leads",
+        "Update Case",
+        "Update Contact",
+        "Update Lead"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-segment.md",
+      "title": "plus-segment",
+      "headings": [
+        "Track Event",
+        "Track Node",
+        "Update User Profile"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-sharepoint-excel.md",
+      "title": "plus-sharepoint-excel",
+      "headings": [
+        "Sync Excel File"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-sharepoint.md",
+      "title": "plus-sharepoint",
+      "headings": [
+        "Add To Sync"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-shopify-products-sync.md",
+      "title": "plus-shopify-products-sync",
+      "headings": [
+        "Sync KB"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-zoho-sales-iq-hitl.md",
+      "title": "plus-zoho-sales-iq-hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-zoho.md",
+      "title": "plus-zoho",
+      "headings": [
+        "Create Appointment",
+        "Delete Appointment",
+        "Delete Record",
+        "Get Appointment By ID",
+        "Get Appointments",
+        "Get File",
+        "Get Organization Details",
+        "Get Record By ID",
+        "Get Records",
+        "Get Users",
+        "Insert Record",
+        "Make API Call",
+        "Search Records",
+        "Send Mail",
+        "Update Appointment",
+        "Update Record",
+        "Upload File"
+      ]
+    },
+    {
+      "path": "snippets/integrations/cards/plus/plus-zohosalesiq.md",
+      "title": "plus-zohosalesiq",
+      "headings": [
+        "Create User",
+        "Start Hitl",
+        "Stop Hitl"
+      ]
+    },
+    {
+      "path": "snippets/integrations/slack-manifest-json.md",
+      "title": "slack-manifest-json",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/slack-manifest-yaml.md",
+      "title": "slack-manifest-yaml",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/attio.md",
+      "title": "attio",
+      "headings": [
+        "Record Created",
+        "Record Deleted",
+        "Record Updated"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/bamboohr.md",
+      "title": "bamboohr",
+      "headings": [
+        "Employee Created",
+        "Employee Deleted",
+        "Employee Updated"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/calendly.md",
+      "title": "calendly",
+      "headings": [
+        "Event Canceled",
+        "Event No Show Created",
+        "Event No Show Deleted",
+        "Event Scheduled"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/chat.md",
+      "title": "chat",
+      "headings": [
+        "Custom Event"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/clickup.md",
+      "title": "clickup",
+      "headings": [
+        "Task Created",
+        "Task Deleted",
+        "Task Updated"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/confluence.md",
+      "title": "confluence",
+      "headings": [
+        "Aggregate File Changes",
+        "File Created",
+        "File Deleted",
+        "File Updated",
+        "Folder Deleted Recursive",
+        "Page Created",
+        "Page Deleted",
+        "Page Updated"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/dropbox.md",
+      "title": "dropbox",
+      "headings": [
+        "Aggregate File Changes",
+        "File Created",
+        "File Deleted",
+        "File Updated",
+        "Folder Deleted Recursive"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/feature-base.md",
+      "title": "feature-base",
+      "headings": [
+        "Post Created",
+        "Post Deleted",
+        "Post Updated",
+        "Post voted"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/freshchat.md",
+      "title": "freshchat",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/github.md",
+      "title": "github",
+      "headings": [
+        "Issue opened",
+        "Pull Request merged",
+        "Pull Request opened",
+        "Pull Request review submitted"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/googlecalendar.md",
+      "title": "googlecalendar",
+      "headings": [
+        "Event Created",
+        "Event Deleted",
+        "Event Updated"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/googledrive.md",
+      "title": "googledrive",
+      "headings": [
+        "File Created",
+        "File Deleted",
+        "Files Readonly Aggregate File Changes",
+        "Files Readonly File Created",
+        "Files Readonly File Deleted",
+        "Files Readonly File Updated",
+        "Files Readonly Folder Deleted Recursive",
+        "Folder Created",
+        "Folder Deleted"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/hitl.md",
+      "title": "hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/hubspot.md",
+      "title": "hubspot",
+      "headings": [
+        "Company Created",
+        "Company Deleted",
+        "Contact Created",
+        "Contact Deleted",
+        "Ticket Created",
+        "Ticket Deleted"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/line.md",
+      "title": "line",
+      "headings": [
+        "Followed"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/linear.md",
+      "title": "linear",
+      "headings": [
+        "Issue Created",
+        "Issue Deleted",
+        "Issue Updated"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/loops.md",
+      "title": "loops",
+      "headings": [
+        "Email Clicked",
+        "Email Delivered",
+        "Email Hard Bounced",
+        "Email Opened",
+        "Email Soft Bounced",
+        "Email Spam Reported",
+        "Email Unsubscribed"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/mailerlite.md",
+      "title": "mailerlite",
+      "headings": [
+        "Subscriber Created"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/notion.md",
+      "title": "notion",
+      "headings": [
+        "Aggregate File Changes",
+        "Comment Created",
+        "File Created",
+        "File Deleted",
+        "File Updated",
+        "Folder Deleted Recursive"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/resend.md",
+      "title": "resend",
+      "headings": [
+        "Email bounced",
+        "Email link clicked",
+        "Email delivery delayed",
+        "Email delivered",
+        "Email failed to send",
+        "Email marked as spam",
+        "Email opened",
+        "Email sent"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/sendgrid.md",
+      "title": "sendgrid",
+      "headings": [
+        "Email Bounced",
+        "Email Link Clicked",
+        "Email Deferred",
+        "Email Delivered",
+        "Email Opened",
+        "Email Processed"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/slack.md",
+      "title": "slack",
+      "headings": [
+        "Member Joined Channel",
+        "Member Joined Workspace",
+        "Member Left Channel",
+        "Reaction Added",
+        "Reaction Removed",
+        "Workflow Webhook"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/stripe.md",
+      "title": "stripe",
+      "headings": [
+        "Charge Failed",
+        "Invoice Payment Failed",
+        "Payment Intent Failed",
+        "Subscription Created",
+        "Subscription Deleted",
+        "Subscription Schedule Created",
+        "Subscription Schedule Updated",
+        "Subscription Updated"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/sunco.md",
+      "title": "sunco",
+      "headings": [
+        "Conversation Created"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/todoist.md",
+      "title": "todoist",
+      "headings": [
+        "Task Added",
+        "Task Completed",
+        "Task Priority Changed"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/trello.md",
+      "title": "trello",
+      "headings": [
+        "Attachment added to card",
+        "Label added to card",
+        "Member added to card",
+        "Card Created",
+        "Card Deleted",
+        "Card Updated",
+        "Comment added to card",
+        "Card created",
+        "Check item created",
+        "Attachment deleted from card",
+        "Card deleted",
+        "Check item deleted",
+        "Comment deleted",
+        "Label removed from card",
+        "Member removed from card",
+        "Card updated",
+        "Check item updated",
+        "Check item state updated on card",
+        "Comment updated",
+        "Vote on card"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/webchat.md",
+      "title": "webchat",
+      "headings": [
+        "Conversation Started",
+        "Custom Trigger (advanced)"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/webflow.md",
+      "title": "webflow",
+      "headings": [
+        "Collection Item Created",
+        "Collection Item Deleted",
+        "Collection Item Published",
+        "Collection Item Unpublished",
+        "Collection Item Updated",
+        "New Comment Thread",
+        "Form Submission",
+        "Page Created",
+        "Page Deleted",
+        "Page Metadata Updated",
+        "Site Publish"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/webhook.md",
+      "title": "webhook",
+      "headings": [
+        "Event"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/whatsapp.md",
+      "title": "whatsapp",
+      "headings": [
+        "Message Template Components Update",
+        "Message Template Quality Update",
+        "Message Template Status Update",
+        "Reaction Added",
+        "Reaction Removed",
+        "Template Category Update"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/workable.md",
+      "title": "workable",
+      "headings": [
+        "Candidate Created",
+        "Candidate Moved"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/zapier.md",
+      "title": "zapier",
+      "headings": [
+        "Event from Zapier"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/botpress/zendesk.md",
+      "title": "zendesk",
+      "headings": [
+        "Article Published",
+        "Article Unpublished"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-apify.md",
+      "title": "plus-apify",
+      "headings": [
+        "Crawler Completed",
+        "Crawler Failed"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-brevo-hitl.md",
+      "title": "plus-brevo-hitl",
+      "headings": [
+        "HITL Started"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-chatwoot.md",
+      "title": "plus-chatwoot",
+      "headings": [
+        "HITL Started"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-email-notifier.md",
+      "title": "plus-email-notifier",
+      "headings": [
+        "Email Sent"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-hitl-api.md",
+      "title": "plus-hitl-api",
+      "headings": [
+        "Hitl Assigned",
+        "Hitl Stopped"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-hubspot-help-desk-hitl.md",
+      "title": "plus-hubspot-help-desk-hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-hubspot-hitl.md",
+      "title": "plus-hubspot-hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-intercom-hitl.md",
+      "title": "plus-intercom-hitl",
+      "headings": [
+        "HITL Started"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-livechat-hitl.md",
+      "title": "plus-livechat-hitl",
+      "headings": [
+        "HITL Started"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-shopify-products-sync.md",
+      "title": "plus-shopify-products-sync",
+      "headings": [
+        "Product Created",
+        "Product Deleted",
+        "Product Updated"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-zoho-sales-iq-hitl.md",
+      "title": "plus-zoho-sales-iq-hitl",
+      "headings": []
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-zohosalesiq.md",
+      "title": "plus-zohosalesiq",
+      "headings": [
+        "Hitl Assigned",
+        "Hitl Stopped"
+      ]
+    },
+    {
+      "path": "snippets/integrations/triggers/plus/plus-zoom.md",
+      "title": "plus-zoom",
+      "headings": [
+        "Transcript Received"
+      ]
+    },
+    {
+      "path": "snippets/integrations/versions.md",
+      "title": "versions",
+      "headings": []
+    },
+    {
+      "path": "snippets/interface-version.md",
+      "title": "interface-version",
+      "headings": []
+    },
+    {
+      "path": "snippets/outgoing-event.md",
+      "title": "outgoing-event",
+      "headings": []
+    },
+    {
+      "path": "snippets/tutorial/good-to-know.md",
+      "title": "good-to-know",
+      "headings": []
+    },
+    {
+      "path": "snippets/webchat/embed-in-div.md",
+      "title": "embed-in-div",
+      "headings": []
+    },
+    {
+      "path": "snippets/webchat/examples/notif-bubble.md",
+      "title": "notif-bubble",
+      "headings": []
+    },
+    {
+      "path": "snippets/webchat/examples/proactive-bubble.md",
+      "title": "proactive-bubble",
+      "headings": []
+    },
+    {
+      "path": "snippets/webchat/get-embed-code.md",
+      "title": "get-embed-code",
+      "headings": []
+    },
+    {
+      "path": "snippets/webchat/inject-script.md",
+      "title": "inject-script",
+      "headings": []
+    },
+    {
+      "path": "snippets/webchat/manual-init.md",
+      "title": "manual-init",
+      "headings": []
+    },
+    {
+      "path": "snippets/youtube.md",
+      "title": "youtube",
+      "headings": []
+    },
+    {
+      "path": "studio/AGENTS.md",
+      "title": "Studio Docs Instructions",
+      "headings": [
+        "Studio Docs Instructions",
+        "Structure",
+        "Important local caveat",
+        "Writing rules",
+        "Verification"
+      ]
+    },
+    {
+      "path": "studio/concepts/actions.md",
+      "title": "Actions",
+      "headings": [
+        "Overview",
+        "Create an Action",
+        "Generate using AI (recommended)",
+        "Write code yourself",
+        "Edit your Action's name/description",
+        "Use Actions",
+        "Give your Autonomous Node instructions",
+        "Manually provide inputs",
+        "Schemas",
+        "Use custom Schemas"
+      ]
+    },
+    {
+      "path": "studio/concepts/agents/analytics-agent.md",
+      "title": "Analytics Agent",
+      "headings": [
+        "Configuration",
+        "Tracking custom events"
+      ]
+    },
+    {
+      "path": "studio/concepts/agents/hitl-agent.md",
+      "title": "HITL Agent",
+      "headings": [
+        "Configuration",
+        "Escalation Integration",
+        "Queue Timeout",
+        "Intent to cancel HITL",
+        "Transcript Context",
+        "HITL Messages",
+        "Exposed Variables"
+      ]
+    },
+    {
+      "path": "studio/concepts/agents/introduction.md",
+      "title": "Agents",
+      "headings": [
+        "Guides",
+        "Order of execution"
+      ]
+    },
+    {
+      "path": "studio/concepts/agents/knowledge-agent.md",
+      "title": "Knowledge Agent",
+      "headings": [
+        "Configuration",
+        "Answer Manually",
+        "Additional Context",
+        "Model Strategy",
+        "Chunks Count",
+        "Exposed Variables",
+        "Generated Response",
+        "Response citations"
+      ]
+    },
+    {
+      "path": "studio/concepts/agents/personality-agent.md",
+      "title": "Personality Agent",
+      "headings": [
+        "Configuration",
+        "Enable Personality Rewriting",
+        "Personality Description",
+        "Model"
+      ]
+    },
+    {
+      "path": "studio/concepts/agents/policy-agent.md",
+      "title": "Policy Agent",
+      "headings": [
+        "Configuration",
+        "Policy Description",
+        "Model",
+        "Additional Information"
+      ]
+    },
+    {
+      "path": "studio/concepts/agents/summary-agent.md",
+      "title": "Summary Agent",
+      "headings": [
+        "Configuration",
+        "Summary Max Tokens",
+        "Transcript Max Lines",
+        "Model",
+        "Exposed Variables",
+        "Conversation Summary",
+        "Conversation Transcript"
+      ]
+    },
+    {
+      "path": "studio/concepts/agents/translator-agent.md",
+      "title": "Translator Agent",
+      "headings": [
+        "Configuration",
+        "Detect Initial User Language",
+        "Detect Language Change",
+        "Model",
+        "Exposed Variables"
+      ]
+    },
+    {
+      "path": "studio/concepts/agents/vision-agent.md",
+      "title": "Vision Agent",
+      "headings": [
+        "Configuration",
+        "Extract from Incoming Images",
+        "Exposed Variables"
+      ]
+    },
+    {
+      "path": "studio/concepts/bot-settings.md",
+      "title": "Bot Settings",
+      "headings": [
+        "General options",
+        "Bot name",
+        "Workflow options",
+        "Inactivity timeout",
+        "Node repetition limit",
+        "Use the Botpress Client",
+        "Configuration variables",
+        "LLM options",
+        "Default fast LLM",
+        "Default best LLM",
+        "Autonomous language model",
+        "RAG language model",
+        "Fallback LLM",
+        "LLMz version"
+      ]
+    },
+    {
+      "path": "studio/concepts/botpress-hub.md",
+      "title": "Botpress Hub",
+      "headings": []
+    },
+    {
+      "path": "studio/concepts/card-hub.md",
+      "title": "Hub",
+      "headings": [
+        "Accessing the Hub",
+        "Installation and use",
+        "Customizing a Workflow",
+        "Sharing Workflows"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/agents.md",
+      "title": "Agents",
+      "headings": [
+        "Knowledge Agent",
+        "Query",
+        "Included Knowledge Bases"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/ai/ai-generate-text.md",
+      "title": "AI Generate Text",
+      "headings": [
+        "Using AI Generate Text"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/ai/ai-task.md",
+      "title": "AI Task",
+      "headings": [
+        "AI Task Overview",
+        "Task Instructions",
+        "AI Task Input",
+        "Storing result in variables",
+        "Task Example",
+        "Example Input",
+        "Displaying result (optional)",
+        "Advanced Settings",
+        "Temperature",
+        "Add transition to handle failure"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/ai/ai-transition.md",
+      "title": "AI Transition",
+      "headings": [
+        "AI Transition Overview",
+        "Using AI Transitions"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/ai/introduction.md",
+      "title": "AI",
+      "headings": []
+    },
+    {
+      "path": "studio/concepts/cards/capture-information.md",
+      "title": "Capture Information",
+      "headings": [
+        "Prompt Field Types",
+        "Single Choice",
+        "Multi Choice",
+        "Boolean",
+        "Confirmation",
+        "Number",
+        "Email Address",
+        "Phone Number",
+        "FullAddress",
+        "Price",
+        "Raw Input",
+        "Answer from a Knowledge Base",
+        "Percentage",
+        "Quantity",
+        "Color",
+        "Time Measurement",
+        "Weight Measurement",
+        "Cron Schedule",
+        "Operating System",
+        "Quantity of People",
+        "Volume Measurement",
+        "Temperature Measurement",
+        "Person",
+        "Datetime",
+        "Formatting Date",
+        "Wait for User Input",
+        "File Upload",
+        "Configuration Steps:",
+        "Example:",
+        "Custom Prompt Fields",
+        "Entity - Regex",
+        "Entity - List",
+        "Advanced Configuration",
+        "Retries",
+        "Validation",
+        "Extract from History",
+        "Cancellation",
+        "Choices",
+        "Advanced",
+        "Prompt Chaining"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/execute-code.md",
+      "title": "Execute Code",
+      "headings": [
+        "Generate code using AI"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/fixed-schedule.md",
+      "title": "Fixed Schedule",
+      "headings": [
+        "Add the Card",
+        "Schedule the Card",
+        "Set a Custom Schedule"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/flow-logic.md",
+      "title": "Flow Logic",
+      "headings": [
+        "Expression",
+        "Natural language",
+        "Code",
+        "Intent"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/introduction.md",
+      "title": "Cards",
+      "headings": [
+        "Add a Card",
+        "Configure a Card"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/send-messages.md",
+      "title": "Send Messages",
+      "headings": [
+        "Configuration",
+        "Text",
+        "Image",
+        "Audio",
+        "Video",
+        "File",
+        "Card",
+        "Carousel",
+        "Location"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/set-inactivity-timeout.md",
+      "title": "Set inactivity timeout",
+      "headings": [
+        "Configuration"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/tables.md",
+      "title": "Tables",
+      "headings": [
+        "Get Record",
+        "Insert Record",
+        "Update Record",
+        "Delete Record",
+        "Find Records"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/utilities.md",
+      "title": "Utilities",
+      "headings": [
+        "Comment",
+        "Image",
+        "Video",
+        "Log",
+        "Log Message",
+        "Logging Levels"
+      ]
+    },
+    {
+      "path": "studio/concepts/cards/webchat.md",
+      "title": "Webchat",
+      "headings": [
+        "Configure Webchat",
+        "Send Custom Event",
+        "Get User Data",
+        "Hide Webchat",
+        "Show Webchat",
+        "Toggle Webchat"
+      ]
+    },
+    {
+      "path": "studio/concepts/controls-and-settings/keyboard-shortcuts.md",
+      "title": "Keyboard Shortcuts",
+      "headings": [
+        "Admin Dashboard Keyboard Shortcuts",
+        "Tables Keyboard Shortcuts"
+      ]
+    },
+    {
+      "path": "studio/concepts/controls-and-settings/studio-commands.md",
+      "title": "Commands",
+      "headings": []
+    },
+    {
+      "path": "studio/concepts/controls-and-settings/studio-preferences.md",
+      "title": "Studio Preferences",
+      "headings": [
+        "Workflow - Snap to Grid",
+        "Enabled",
+        "Disabled",
+        "Studio Theme"
+      ]
+    },
+    {
+      "path": "studio/concepts/copy-to-bot.md",
+      "title": "Copy to bot",
+      "headings": [
+        "Use Cases",
+        "How to Copy a Bot",
+        "How it works"
+      ]
+    },
+    {
+      "path": "studio/concepts/debugger-logs-json.md",
+      "title": "Debugger, Logs & JSON",
+      "headings": [
+        "Event Debugger",
+        "Logs",
+        "Logging User Information",
+        "Logging Workflow Data",
+        "Logging Environment Configurations",
+        "Checking the Botpress Studio Logs",
+        "Checking the Production Logs",
+        "State",
+        "JSON"
+      ]
+    },
+    {
+      "path": "studio/concepts/emulator.md",
+      "title": "Emulator",
+      "headings": [
+        "Shortcuts",
+        "Accessing the Emulator",
+        "Resend the Same Messages",
+        "Options",
+        "New Conversation",
+        "Start as a new user",
+        "Simulate timeout event",
+        "In-line Logs",
+        "Bot events",
+        "Knowledge Base",
+        "Execute",
+        "AI",
+        "Flow Logic",
+        "Capture Information"
+      ]
+    },
+    {
+      "path": "studio/concepts/find.md",
+      "title": "Find",
+      "headings": [
+        "Features"
+      ]
+    },
+    {
+      "path": "studio/concepts/home.md",
+      "title": "Home",
+      "headings": [
+        "Instructions",
+        "Knowledge Bases",
+        "Tools",
+        "Communication Channels",
+        "Conversation analysis",
+        "Learning Experiences"
+      ]
+    },
+    {
+      "path": "studio/concepts/hooks.md",
+      "title": "Hooks",
+      "headings": [
+        "Hooks vs. Actions / Execute Code",
+        "Overview",
+        "Add a Hook",
+        "Hook types",
+        "Before Incoming",
+        "After Incoming",
+        "Before Outgoing",
+        "Before LLMz Execution",
+        "After LLMz Execution",
+        "After LLMz iteration",
+        "After Conversation End",
+        "After Turn End",
+        "Troubleshooting"
+      ]
+    },
+    {
+      "path": "studio/concepts/import-export-bots.md",
+      "title": "Import & Export",
+      "headings": [
+        "How to Export a Bot",
+        "How to Import a Bot",
+        "Video tutorial"
+      ]
+    },
+    {
+      "path": "studio/concepts/inspector.md",
+      "title": "Inspector",
+      "headings": [
+        "Logged-in Account",
+        "Share",
+        "Publish"
+      ]
+    },
+    {
+      "path": "studio/concepts/integrations.md",
+      "title": "Integrations",
+      "headings": [
+        "Using Integrations",
+        "Search",
+        "Install",
+        "Configure",
+        "Usage"
+      ]
+    },
+    {
+      "path": "studio/concepts/knowledge-base/add-sources.md",
+      "title": "Add sources to Knowledge Base",
+      "headings": [
+        "Websites",
+        "From a website's root domain",
+        "From specific pages",
+        "Re-crawling",
+        "Documents",
+        "From API",
+        "Tables",
+        "Search the web",
+        "Filter by website",
+        "Filter by time period",
+        "Rich text",
+        "Filter by column",
+        "Sources from integrations"
+      ]
+    },
+    {
+      "path": "studio/concepts/knowledge-base/introduction.md",
+      "title": "Knowledge Bases",
+      "headings": [
+        "Create a Knowledge Base",
+        "Add sources",
+        "Search a Knowledge Base",
+        "Using an Autonomous Node",
+        "Using a Standard Node",
+        "Search multiple Knowledge Bases",
+        "Search all Knowledge Bases simultaneously",
+        "Pick Knowledge Bases to search based on the query",
+        "Handle no answer found",
+        "Storage limit",
+        "Troubleshooting",
+        "Check logs",
+        "Inspect responses"
+      ]
+    },
+    {
+      "path": "studio/concepts/knowledge-base/knowledge-base-best-practices.md",
+      "title": "Knowledge Base Best Practices",
+      "headings": [
+        "Structured vs. Unstructured Information",
+        "Data Quality",
+        "Choosing the Right Knowledge Type",
+        "Using Website Crawlers and Search Engines",
+        "If you have a valid sitemap",
+        "If you don't have a valid sitemap",
+        "Use the Autonomous Node",
+        "Other knowledge ingestion methods",
+        "Direct API Calls (Files API)",
+        "Example",
+        "Fixed Scheduler (cron job)",
+        "Example",
+        "Webhook (Trigger)",
+        "Example"
+      ]
+    },
+    {
+      "path": "studio/concepts/library.md",
+      "title": "Library",
+      "headings": [
+        "Intents",
+        "Creating an Intent",
+        "Adding Utterances",
+        "Inline Intents",
+        "Entities",
+        "Custom Entities",
+        "Using Entities",
+        "List Entities",
+        "Pattern Entities"
+      ]
+    },
+    {
+      "path": "studio/concepts/nodes/autonomous-node.md",
+      "title": "Autonomous Node",
+      "headings": [
+        "Add an Autonomous Node",
+        "Configuration",
+        "Add Cards",
+        "Give access to variables",
+        "Override default models",
+        "Prompting tips",
+        "Use Markdown",
+        "Be specific",
+        "Guide the conversation",
+        "Refer to tools directly",
+        "Example instructions",
+        "Identity",
+        "Scope",
+        "Responsibility",
+        "Response Style",
+        "Ability",
+        "Guardrails",
+        "Instructions",
+        "Troubleshooting",
+        "Check the Inspect window",
+        "Choose the right model",
+        "Check your LLMz version"
+      ]
+    },
+    {
+      "path": "studio/concepts/nodes/introduction.md",
+      "title": "Nodes",
+      "headings": [
+        "Overview",
+        "Usage",
+        "Add a Node",
+        "Transition between Nodes",
+        "Move a Node",
+        "Rename a Node",
+        "Test a Node",
+        "Copy/Delete a Node",
+        "Types of Node",
+        "Standard Node",
+        "Autonomous Node",
+        "Start Node",
+        "Entry Node",
+        "Exit Node",
+        "End Node",
+        "Triggers",
+        "Exception handlers",
+        "Comments"
+      ]
+    },
+    {
+      "path": "studio/concepts/schema.md",
+      "title": "Schema",
+      "headings": []
+    },
+    {
+      "path": "studio/concepts/schemas.md",
+      "title": "Schemas",
+      "headings": [
+        "Creating and Using Schemas",
+        "JSON Schema Basics",
+        "Creating a schema",
+        "Using schemas",
+        "Testing Schemas",
+        "Usage in AI Task",
+        "Conditionally Show Inputs - Input trees",
+        "Example 1: Changing the Type of a Variable",
+        "How It Works",
+        "Example 2: Conditionally Showing Extra Settings",
+        "How It Works",
+        "Trying it out",
+        "Summary"
+      ]
+    },
+    {
+      "path": "studio/concepts/tables.md",
+      "title": "Tables",
+      "headings": [
+        "Creating a Table",
+        "Making Fields Searchable",
+        "Types of Fields (Columns)",
+        "Filtering Records",
+        "Logical Operators",
+        "Types of Rules",
+        "Rule Groups",
+        "Creating a Filter",
+        "Manually Editing Filters",
+        "Operations on Tables - via the Interface",
+        "Add records to a table",
+        "Update records in a table",
+        "Delete records from a table",
+        "Operations on Tables - via Cards",
+        "Operations on Tables - via Botpress Client",
+        "List tables",
+        "Create Table Rows",
+        "Find & Filter Table Rows",
+        "Projection & Aggregation",
+        "Update Table Rows",
+        "Delete Table Rows",
+        "Upsert Table Rows",
+        "Create Table",
+        "Update Table",
+        "Adding a new field",
+        "Removing an existing field:",
+        "Renaming the table",
+        "Rename Table Column",
+        "Get Table",
+        "Delete Table",
+        "Operations on Tables - via Code",
+        "Create record",
+        "Create records",
+        "Delete record",
+        "Delete records",
+        "Find records",
+        "Basic usage and pagination",
+        "Searching fields with natural language",
+        "Filtering results",
+        "**Primitive Filter**",
+        "**Logical Filter**",
+        "Using AI to generate filters",
+        "Re-using filters (selectors)",
+        "Difference between search and AI filters",
+        "Get record",
+        "Update record",
+        "Upsert record",
+        "Computed Columns",
+        "Selecting the basis of computation",
+        "AI-based computed columns",
+        "Code-based computed columns",
+        "Updating computed values",
+        "Importing and Exporting",
+        "Import a Table",
+        "Export a Table"
+      ]
+    },
+    {
+      "path": "studio/concepts/triggers.md",
+      "title": "Triggers",
+      "headings": [
+        "Triggers vs. Nodes",
+        "Add a Trigger",
+        "Test a Trigger",
+        "Webchat Triggers",
+        "Conversation Started",
+        "Custom Trigger",
+        "Fixed Schedule",
+        "Integrations"
+      ]
+    },
+    {
+      "path": "studio/concepts/variables/built-in.md",
+      "title": "Built-in variables",
+      "headings": []
+    },
+    {
+      "path": "studio/concepts/variables/in-code.md",
+      "title": "Use variables in code",
+      "headings": [
+        "Assign a value to a variable",
+        "Use variables in conditional statements",
+        "Use variables in functions",
+        "Combine variables",
+        "Check variable types",
+        "Use variables with external APIs"
+      ]
+    },
+    {
+      "path": "studio/concepts/variables/overview.md",
+      "title": "Variables",
+      "headings": [
+        "Variable scopes",
+        "Create a variable",
+        "Assign a value to your variable",
+        "Read your variable",
+        "Data types for variables"
+      ]
+    },
+    {
+      "path": "studio/concepts/variables/pass-between-workflows.md",
+      "title": "Pass variables between Workflows",
+      "headings": [
+        "From a parent Workflow to a sub-Workflow",
+        "From a sub-Workflow to a parent Workflow"
+      ]
+    },
+    {
+      "path": "studio/concepts/variables/scopes/bot.md",
+      "title": "Bot variables",
+      "headings": [
+        "Read a bot variable"
+      ]
+    },
+    {
+      "path": "studio/concepts/variables/scopes/configuration.md",
+      "title": "Configuration variables",
+      "headings": [
+        "Create a configuration variable",
+        "Read a configuration variable"
+      ]
+    },
+    {
+      "path": "studio/concepts/variables/scopes/conversation.md",
+      "title": "Conversation variables",
+      "headings": [
+        "Read a conversation variable"
+      ]
+    },
+    {
+      "path": "studio/concepts/variables/scopes/user.md",
+      "title": "User variables",
+      "headings": [
+        "Read a user variable"
+      ]
+    },
+    {
+      "path": "studio/concepts/variables/scopes/workflow.md",
+      "title": "Workflow variables",
+      "headings": [
+        "Read a Workflow variable"
+      ]
+    },
+    {
+      "path": "studio/concepts/versions.md",
+      "title": "Versions",
+      "headings": [
+        "Accessing Versions",
+        "Creating a new Version",
+        "Reverting to a previous Version"
+      ]
+    },
+    {
+      "path": "studio/concepts/workflows.md",
+      "title": "Workflows",
+      "headings": [
+        "Overview",
+        "Built-in Workflows",
+        "Main",
+        "Error",
+        "Timeout",
+        "Conversation End",
+        "Add a Workflow",
+        "From Botpress Hub",
+        "Transition to a Workflow",
+        "Group Workflows in folders",
+        "Share a Workflow"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/additional-information/botpress-features.md",
+      "title": "Botpress Features",
+      "headings": [
+        "Overall Product Specifications",
+        "Enterprise-Specific Features​"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/additional-information/index.md",
+      "title": "Additional Information",
+      "headings": []
+    },
+    {
+      "path": "studio/guides/advanced/additional-information/languages.md",
+      "title": "Languages",
+      "headings": [
+        "Supported Languages",
+        "Translator Agent",
+        "Configuration",
+        "Exposed Variables",
+        "Example - setting language to french",
+        "Resetting the language"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/additional-information/limits-and-quotas-of-botpress-cloud.md",
+      "title": "Platform Limits",
+      "headings": [
+        "Limits and Quotas of Botpress Cloud",
+        "Limits",
+        "Quotas"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/additional-information/tips-tricks.md",
+      "title": "Tips & Tricks",
+      "headings": [
+        "Using Markdown in Botpress",
+        "Timely Greeting",
+        "Using External APIs in Botpress",
+        "Example - [The Bored API](https://www.boredapi.com/)",
+        "Send Emails using [SendGrid API](https://sendgrid.com/)",
+        "Use ChatGPT API in Execute Code"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/best-practices-for-state-management.md",
+      "title": "State Management",
+      "headings": [
+        "Overview",
+        "Understanding State Size Limits",
+        "Avoiding Common Workflow Design Pitfalls",
+        "Workflow Structure and State Retention",
+        "Scenario 1: Proper Workflow Exit",
+        "Scenario 2: Improper Workflow Exit",
+        "Best Practices for State Management",
+        "1. Design Workflows with Proper Exits",
+        "2. Manually Clear Unused Variables",
+        "3. Minimize Use of Large Variables in Main Workflow",
+        "4. Monitor and Audit State Size",
+        "Optimizing Nested Workflow Designs",
+        "Conclusion"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/event-properties.md",
+      "title": "Event Properties",
+      "headings": []
+    },
+    {
+      "path": "studio/guides/advanced/execute-code.md",
+      "title": "Execute Code",
+      "headings": [
+        "Inbuilt Packages",
+        "How to Use",
+        "Versioning",
+        "Examples",
+        "Transitioning from Another Language to Botpress"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/exporting-data/analyze-llmz-responses.md",
+      "title": "Accessing The Autonomous Nodes Thought Process",
+      "headings": [
+        "Using LLMz hooks",
+        "Step 1: Setting Up Your Analytics Tool",
+        "Step 2: Configuring the \"After LLMz Execution\" Hook",
+        "Example Code for the After LLMz Execution Hook",
+        "The `execution` Object",
+        "Structure of `execution` Object"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/exporting-data/exporting-compiled-bot-analytics-with-the-botpress-api.md",
+      "title": "Compiled Bot Analytics",
+      "headings": [
+        "Making a request to the API"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/exporting-data/exporting-raw-conversations-with-the-botpress-api.md",
+      "title": "Raw Conversations",
+      "headings": [
+        "1. Getting the Conversations list from the API",
+        "Using Axios",
+        "Using the Botpress Client library",
+        "2. Getting all Conversations from the API",
+        "Getting conversations gradually",
+        "Getting all conversations",
+        "3. Getting the Messages list",
+        "4. Formatting the Messages list"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/exporting-data/getting-the-conversation-history-from-within-your-bot.md",
+      "title": "Conversation History",
+      "headings": [
+        "Using the Summary Agent",
+        "Advantages",
+        "Disadvantages",
+        "Using Hooks",
+        "Advantages",
+        "Disadvantages",
+        "Setting up the Hooks",
+        "Sending the Conversation History"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/exporting-data/introduction.md",
+      "title": "Exporting Data",
+      "headings": []
+    },
+    {
+      "path": "studio/guides/advanced/exporting-data/streaming-analytics-from-within-your-bot-with-hooks.md",
+      "title": "Streaming Analytics",
+      "headings": [
+        "Setting up Mixpanel",
+        "Setting up the Hooks"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/kitchen-sink-advanced-starter-template.md",
+      "title": "Advanced Starter Template",
+      "headings": [
+        "Import Guide",
+        "Purpose",
+        "Core Functionalities"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/retention-period.md",
+      "title": "Retention Period",
+      "headings": []
+    },
+    {
+      "path": "studio/guides/advanced/safety/brand-safety-framework.md",
+      "title": "Brand Safety Framework",
+      "headings": [
+        "LLM Transparency",
+        "Key Features",
+        "Policy Agent",
+        "Usage",
+        "RAG Safety",
+        "Usage",
+        "LLM Inspector",
+        "Usage",
+        "HITL",
+        "Usage"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/safety/introduction.md",
+      "title": "Safety",
+      "headings": [
+        "Key Safety Features",
+        "**Why Safety Matters**"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/safety/preventing-abuse.md",
+      "title": "Preventing Abuse",
+      "headings": [
+        "Rate Limits",
+        "Allowed Origins",
+        "Web Application Firewall (WAF)",
+        "Billing Limits"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/tips-to-optimize-ai-cost.md",
+      "title": "Tips to optimize AI Cost",
+      "headings": [
+        "Caching AI Responses",
+        "Optimize your Knowledge Bases",
+        "Use Execute Code Card to lower AI Spend cost",
+        "Tips for AI Tasks, AI Generate Text, and Translations",
+        "How to Prevent Caching"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/transition.md",
+      "title": "Transition",
+      "headings": [
+        "Expression",
+        "Always transition to another node",
+        "Intent"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/use-code.md",
+      "title": "Using code in Studio",
+      "headings": [
+        "Language",
+        "Where you can use code",
+        "Actions",
+        "Execute Code Cards",
+        "Hooks",
+        "Libraries"
+      ]
+    },
+    {
+      "path": "studio/guides/advanced/v12.md",
+      "title": "Botpress v12 (and self-hosted versions)",
+      "headings": [
+        "Existing customers",
+        "Moving forward with Botpress Cloud",
+        "FAQ"
+      ]
+    },
+    {
+      "path": "studio/guides/how-to/different-an-models.md",
+      "title": "Use different LLM for Autonomous Nodes",
+      "headings": [
+        "Step 1: Find the Node, Workflow and model IDs",
+        "Node and Workflow IDs",
+        "Model ID",
+        "Step 2: Add a Hook to change models",
+        "Troubleshooting",
+        "State is undefined",
+        "Check if IDs matched",
+        "Check if model actually changed"
+      ]
+    },
+    {
+      "path": "studio/guides/how-to/how-to-setup-oauth-with-github-in-botpress-using-integrations.md",
+      "title": "Adding user authentication to your bot via OAuth",
+      "headings": [
+        "Demo",
+        "Bot Setup",
+        "Integration",
+        "Writing this integration"
+      ]
+    },
+    {
+      "path": "studio/guides/how-to/send-reminders.md",
+      "title": "Send reminders to conversations",
+      "headings": [
+        "Step 1: Setup your Personal Access Token",
+        "Create the token",
+        "Store the token in a variable",
+        "Step 2: Add a Fixed Schedule Trigger",
+        "Step 3: Add an Execute Code Card",
+        "Step 4: Apply the custom code"
+      ]
+    },
+    {
+      "path": "studio/guides/how-to/track-ai-spend-in-table.md",
+      "title": "Track AI spend in a table",
+      "headings": [
+        "Step 1: Create a table",
+        "Step 2: Add a Hook to track AI spend",
+        "Step 3: Test your table",
+        "Step 4 (Optional): Calculate total AI spend per conversation"
+      ]
+    },
+    {
+      "path": "studio/guides/how-to/translate.md",
+      "title": "Translate Webchat UI",
+      "headings": [
+        "Step 1: Translate elements from Webchat settings",
+        "Name and description",
+        "Composer placeholder",
+        "Step 2: Translate elements with CSS",
+        "New conversation modal",
+        "\"Today\" label",
+        "Delivery status"
+      ]
+    },
+    {
+      "path": "studio/guides/introduction.md",
+      "title": "Introduction",
+      "headings": [
+        "Learn by doing"
+      ]
+    },
+    {
+      "path": "studio/introduction.md",
+      "title": "Introduction to Studio",
+      "headings": [
+        "Key concepts"
+      ]
+    },
+    {
+      "path": "studio/tutorial.md",
+      "title": "tutorial",
+      "headings": []
+    },
+    {
+      "path": "tutorial/basics/custom-logic/adding-cards.md",
+      "title": "Adding Cards",
+      "headings": []
+    },
+    {
+      "path": "tutorial/basics/custom-logic/creating-nodes.md",
+      "title": "Creating Nodes",
+      "headings": []
+    },
+    {
+      "path": "tutorial/basics/custom-logic/using-custom-logic-with-ai.md",
+      "title": "Using custom logic with AI",
+      "headings": []
+    },
+    {
+      "path": "tutorial/basics/custom-logic/workflows.md",
+      "title": "Workflows",
+      "headings": [
+        "Nodes",
+        "Transitions"
+      ]
+    },
+    {
+      "path": "tutorial/basics/first-steps/adding-knowledge.md",
+      "title": "Adding knowledge",
+      "headings": []
+    },
+    {
+      "path": "tutorial/basics/first-steps/prompting.md",
+      "title": "Prompting",
+      "headings": [
+        "Write a custom prompt"
+      ]
+    },
+    {
+      "path": "tutorial/basics/storing-information/assigning-a-value.md",
+      "title": "Assigning a value",
+      "headings": [
+        "Giving access to variables",
+        "Modifying your prompt"
+      ]
+    },
+    {
+      "path": "tutorial/basics/storing-information/scoping-variables.md",
+      "title": "Scoping variables",
+      "headings": [
+        "Changing a variable's scope"
+      ]
+    },
+    {
+      "path": "tutorial/basics/storing-information/variables.md",
+      "title": "Variables",
+      "headings": []
+    },
+    {
+      "path": "tutorial/introduction.md",
+      "title": "Introduction",
+      "headings": [
+        "What is Botpress?",
+        "Who is this tutorial for?",
+        "How should I use this tutorial?",
+        "Do I need to know how to code?",
+        "Start the tutorial"
+      ]
+    },
+    {
+      "path": "webchat/get-started/configure-your-webchat.md",
+      "title": "Configure Webchat",
+      "headings": [
+        "Bot identity",
+        "Contact",
+        "Bot appearance",
+        "Use custom styles",
+        "Position Webchat on the left",
+        "Deploy settings",
+        "Proactive message bubble",
+        "Features"
+      ]
+    },
+    {
+      "path": "webchat/get-started/embed-in-element.md",
+      "title": "Embed Webchat in an element",
+      "headings": []
+    },
+    {
+      "path": "webchat/get-started/embedding-webchat.md",
+      "title": "Embed Webchat",
+      "headings": []
+    },
+    {
+      "path": "webchat/get-started/introduction.md",
+      "title": "Introduction to Webchat",
+      "headings": [
+        "Getting Started",
+        "Add your bot to your CMS"
+      ]
+    },
+    {
+      "path": "webchat/get-started/quick-start.md",
+      "title": "Quickstart",
+      "headings": [
+        "Next steps"
+      ]
+    },
+    {
+      "path": "webchat/integrations/webflow.md",
+      "title": "Webflow",
+      "headings": [
+        "Next steps"
+      ]
+    },
+    {
+      "path": "webchat/integrations/wix.md",
+      "title": "Wix",
+      "headings": [
+        "As a chat bubble",
+        "In an HTML div",
+        "As a website",
+        "Next steps"
+      ]
+    },
+    {
+      "path": "webchat/integrations/wordpress.md",
+      "title": "WordPress",
+      "headings": [
+        "Next steps"
+      ]
+    },
+    {
+      "path": "webchat/interact/error-handling.md",
+      "title": "Error handling",
+      "headings": [
+        "Configuration Errors",
+        "Missing client ID",
+        "Invalid client ID",
+        "Missing API URL",
+        "Invalid API URL",
+        "Missing bot ID",
+        "Missing config URL",
+        "Invalid config URL",
+        "Invalid config",
+        "Config access denied",
+        "Bot Errors",
+        "Bot is blocked",
+        "Quota exceeded",
+        "Not a participant",
+        "Invalid message content type",
+        "Network Errors",
+        "Network error",
+        "SSE disconnected"
+      ]
+    },
+    {
+      "path": "webchat/interact/listen-to-events.md",
+      "title": "Listen to events",
+      "headings": [
+        "With embedded Webchat",
+        "Webchat is initialized",
+        "Webchat is ready",
+        "Webchat opens",
+        "Webchat closes",
+        "New conversation starts",
+        "Message is sent",
+        "Error occurs",
+        "Custom event",
+        "With the Webchat React library",
+        "New conversation starts",
+        "Message is sent",
+        "Error occurs",
+        "Webchat visibility changes",
+        "Configuration changes",
+        "Custom event",
+        "Bot is typing"
+      ]
+    },
+    {
+      "path": "webchat/interact/open-close-webchat.md",
+      "title": "Open/close your Webchat",
+      "headings": [
+        "Open Webchat",
+        "Close Webchat",
+        "Toggle Webchat"
+      ]
+    },
+    {
+      "path": "webchat/interact/open-webchat-on-page-load.md",
+      "title": "Automatically open Webchat on page load",
+      "headings": [
+        "On any visit to your website",
+        "On visits with a specific link",
+        "Limitation when manually initializing Webchat"
+      ]
+    },
+    {
+      "path": "webchat/interact/proactive-message-bubble.md",
+      "title": "Display proactive bubble",
+      "headings": [
+        "Setup",
+        "Configuration",
+        "Proactive message",
+        "Trigger type",
+        "Delay time"
+      ]
+    },
+    {
+      "path": "webchat/interact/reference.md",
+      "title": "Webchat methods reference",
+      "headings": [
+        "`open`",
+        "Parameters",
+        "Returns",
+        "`close`",
+        "Parameters",
+        "Returns",
+        "`toggle`",
+        "Parameters",
+        "Returns",
+        "`updateUser`",
+        "Parameters",
+        "Returns",
+        "`getUser`",
+        "Parameters",
+        "Returns",
+        "`config`",
+        "Parameters",
+        "Returns",
+        "`restartConversation`",
+        "Parameters",
+        "Returns",
+        "`sendMessage`",
+        "Parameters",
+        "Returns",
+        "`sendEvent`",
+        "Parameters",
+        "Returns",
+        "`setUnreadMessageCount`",
+        "Parameters",
+        "Returns",
+        "`on`",
+        "Parameters",
+        "Returns"
+      ]
+    },
+    {
+      "path": "webchat/interact/send-custom-events/from-webchat.md",
+      "title": "Send custom events from Webchat to your website",
+      "headings": []
+    },
+    {
+      "path": "webchat/interact/send-custom-events/to-webchat.md",
+      "title": "Send custom events from your website to Webchat",
+      "headings": [
+        "With embedded Webchat",
+        "With the Webchat React library"
+      ]
+    },
+    {
+      "path": "webchat/interact/send-message.md",
+      "title": "Send a message from user",
+      "headings": [
+        "Send a message on the user's behalf",
+        "Start the conversation on the user's behalf"
+      ]
+    },
+    {
+      "path": "webchat/interact/send-user-data.md",
+      "title": "Send user data",
+      "headings": [
+        "Update user data",
+        "Initialize with user data",
+        "Access user data",
+        "In Studio",
+        "On your website"
+      ]
+    },
+    {
+      "path": "webchat/interact/start-trigger.md",
+      "title": "Trigger actions when conversation starts",
+      "headings": []
+    },
+    {
+      "path": "webchat/interact/update-config.md",
+      "title": "Update Webchat configuration",
+      "headings": [
+        "Update configuration",
+        "Switch to dark theme"
+      ]
+    },
+    {
+      "path": "webchat/interact/use-custom-toggle.md",
+      "title": "Use custom toggle to open/close Webchat",
+      "headings": []
+    },
+    {
+      "path": "webchat/interact/webchat-notification.md",
+      "title": "Display notification bubble",
+      "headings": [
+        "Step 1: Add a Hook to your bot",
+        "Step 2: Configure your website",
+        "Add the bubble HTML element",
+        "Add JavaScript",
+        "Add CSS"
+      ]
+    },
+    {
+      "path": "webchat/react-library/components/composer.md",
+      "title": "Composer",
+      "headings": [
+        "Props"
+      ]
+    },
+    {
+      "path": "webchat/react-library/components/container.md",
+      "title": "Container",
+      "headings": [
+        "Props"
+      ]
+    },
+    {
+      "path": "webchat/react-library/components/fab.md",
+      "title": "Floating Action Button",
+      "headings": [
+        "Props"
+      ]
+    },
+    {
+      "path": "webchat/react-library/components/header.md",
+      "title": "Header",
+      "headings": [
+        "Props"
+      ]
+    },
+    {
+      "path": "webchat/react-library/components/message-list.md",
+      "title": "MessageList",
+      "headings": [
+        "Props"
+      ]
+    },
+    {
+      "path": "webchat/react-library/components/stylesheet-provider.md",
+      "title": "StylesheetProvider",
+      "headings": [
+        "Props"
+      ]
+    },
+    {
+      "path": "webchat/react-library/components/webchat.md",
+      "title": "Webchat",
+      "headings": [
+        "Props"
+      ]
+    },
+    {
+      "path": "webchat/react-library/get-started.md",
+      "title": "Get started",
+      "headings": [
+        "Step 1: Installation",
+        "Install the NPM package",
+        "Obtain your Client ID",
+        "Step 2: Build a component",
+        "Option 1: Use the `Webchat` component",
+        "Option 2: Build Webchat manually",
+        "Step 3: Configure Webchat",
+        "If you're using the `Webchat` component",
+        "If you're manually building Webchat"
+      ]
+    },
+    {
+      "path": "webchat/react-library/hooks/use-webchat-client.md",
+      "title": "useWebchat",
+      "headings": [
+        "Usage",
+        "Parameters",
+        "Returned Values"
+      ]
+    }
+  ]
+}

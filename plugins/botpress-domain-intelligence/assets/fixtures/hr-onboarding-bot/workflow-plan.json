@@ -1,0 +1,90 @@
+{
+  "workflows": [
+    {
+      "workflow_id": "main-screening",
+      "purpose": "Collect consent and applicant data, then persist the application.",
+      "entry": "Entry Node",
+      "nodes": [
+        {
+          "node_id": "start-screening",
+          "node_type": "Standard Node",
+          "purpose": "Introduce the screening flow and explain the process.",
+          "cards": [
+            { "card_id": "send-intro", "card_type": "Send Messages", "purpose": "Explain the process." },
+            { "card_id": "capture-consent", "card_type": "Capture Information", "purpose": "Capture explicit consent." }
+          ]
+        },
+        {
+          "node_id": "collect-profile",
+          "node_type": "Standard Node",
+          "purpose": "Capture applicant profile fields and CV upload.",
+          "cards": [
+            { "card_id": "capture-profile", "card_type": "Capture Information", "purpose": "Capture contact and role data." },
+            { "card_id": "capture-cv", "card_type": "Capture Information", "purpose": "Capture CV file upload." }
+          ]
+        },
+        {
+          "node_id": "persist-and-notify",
+          "node_type": "Standard Node",
+          "purpose": "Save the application and notify the recruiter.",
+          "cards": [
+            { "card_id": "save-application", "card_type": "Execute Code", "purpose": "Persist the application and call the recruiter webhook.", "specialist_required": true },
+            { "card_id": "go-complete", "card_type": "Flow Logic", "purpose": "Transition to completion workflow." }
+          ]
+        }
+      ],
+      "transitions": [
+        { "from": "start-screening", "to": "collect-profile", "condition": "Consent is true" },
+        { "from": "collect-profile", "to": "persist-and-notify", "condition": "All required fields are captured" },
+        { "from": "persist-and-notify", "to": "submission-complete", "condition": "Application saved successfully" }
+      ],
+      "variables_read": ["workflow.fullName", "workflow.telegramUsername", "workflow.phoneNumber"],
+      "variables_write": ["workflow.cvFileUrl", "conversation.applicationId"],
+      "error_paths": ["Transition to built-in Error workflow when persistence fails."],
+      "timeout_paths": ["Built-in Timeout workflow can explain that the application session expired."],
+      "source_refs": [
+        "https://botpress.com/docs/studio/concepts/workflows",
+        "https://botpress.com/docs/studio/concepts/cards/capture-information",
+        "https://botpress.com/docs/studio/concepts/cards/execute-code"
+      ]
+    },
+    {
+      "workflow_id": "submission-complete",
+      "purpose": "Confirm the application submission and end cleanly.",
+      "entry": "Entry Node",
+      "nodes": [
+        {
+          "node_id": "confirm-submission",
+          "node_type": "Standard Node",
+          "purpose": "Send a confirmation message and close the conversation.",
+          "cards": [
+            { "card_id": "send-confirmation", "card_type": "Send Messages", "purpose": "Confirm successful submission." },
+            { "card_id": "end-conversation", "card_type": "Flow Logic", "purpose": "End the workflow path." }
+          ]
+        }
+      ],
+      "transitions": [],
+      "variables_read": ["conversation.applicationId"],
+      "variables_write": [],
+      "error_paths": [],
+      "timeout_paths": [],
+      "source_refs": [
+        "https://botpress.com/docs/studio/concepts/workflows",
+        "https://botpress.com/docs/studio/concepts/cards/send-messages"
+      ]
+    }
+  ],
+  "artifact_requests": [
+    { "artifact_type": "execute_code", "target_id": "save-application", "summary": "Persist candidate data and notify the recruiter webhook." },
+    { "artifact_type": "table", "target_id": "candidate_applications", "summary": "Define the candidate storage table." },
+    { "artifact_type": "integration", "target_id": "telegram-channel", "summary": "Set up candidate-facing Telegram channel support." },
+    { "artifact_type": "hook", "target_id": "after-turn-end-cost", "summary": "Optional spend analytics hook." }
+  ],
+  "clarification_needed": [],
+  "source_refs": [
+    "https://botpress.com/docs/studio/concepts/workflows",
+    "https://botpress.com/docs/studio/concepts/cards/flow-logic",
+    "https://botpress.com/docs/studio/concepts/cards/send-messages"
+  ]
+}
+

@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "artifact_type": "execute_code",
+      "target_id": "crm-handoff",
+      "rationale": "Execute Code can classify the lead and forward a CRM-ready payload in one controlled step.",
+      "implementation_steps": [
+        "Compute a simple sales priority from budget and timeline.",
+        "Build the CRM payload from workflow variables.",
+        "Post the payload to the configured CRM webhook."
+      ],
+      "code_or_config": {
+        "language": "javascript",
+        "content": "workflow.salesPriority = workflow.budgetRange === \"enterprise\" ? \"high\" : \"standard\";\n\nconst payload = {\n  companyName: workflow.companyName,\n  website: workflow.website,\n  employeeCount: workflow.employeeCount,\n  budgetRange: workflow.budgetRange,\n  timeline: workflow.timeline,\n  contactEmail: workflow.contactEmail,\n  salesPriority: workflow.salesPriority\n};\n\nawait axios.post(env.CRM_WEBHOOK_URL, payload);"
+      },
+      "validation_rules": [
+        "No imports or require calls.",
+        "CRM webhook URL must come from env.CRM_WEBHOOK_URL."
+      ],
+      "source_refs": ["https://botpress.com/docs/studio/concepts/cards/execute-code"]
+    },
+    {
+      "artifact_type": "table",
+      "target_id": "qualified_leads",
+      "rationale": "The table keeps a Botpress-side audit of qualification results before downstream CRM confirmation.",
+      "implementation_steps": [
+        "Create the qualified_leads table.",
+        "Mark company_name, website, budget_range, contact_email, and sales_priority as searchable."
+      ],
+      "code_or_config": {
+        "language": "markdown",
+        "content": "Columns: company_name, website, employee_count, budget_range, timeline, contact_email, sales_priority."
+      },
+      "validation_rules": ["Do not exceed Botpress table limits."],
+      "source_refs": ["https://botpress.com/docs/studio/concepts/tables"]
+    },
+    {
+      "artifact_type": "integration",
+      "target_id": "crm-webhook",
+      "rationale": "Webhook delivery is enough for MVP CRM handoff and avoids custom SDK work.",
+      "implementation_steps": [
+        "Document the CRM webhook contract.",
+        "Store the target URL in configuration.",
+        "Coordinate payload mapping with the sales system owner."
+      ],
+      "code_or_config": {
+        "language": "markdown",
+        "content": "Required config: CRM_WEBHOOK_URL."
+      },
+      "validation_rules": ["Validate the payload contract with the CRM owner before rollout."],
+      "source_refs": ["https://botpress.com/docs/studio/concepts/cards/execute-code"]
+    }
+  ],
+  "clarification_needed": [],
+  "source_refs": [
+    "https://botpress.com/docs/studio/concepts/cards/execute-code",
+    "https://botpress.com/docs/studio/concepts/tables"
+  ]
+}
+

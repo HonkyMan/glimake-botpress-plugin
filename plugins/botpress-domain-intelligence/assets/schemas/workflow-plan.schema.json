@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "workflow-plan.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "workflows",
+    "artifact_requests",
+    "clarification_needed",
+    "source_refs"
+  ],
+  "properties": {
+    "workflows": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "workflow_id",
+          "purpose",
+          "entry",
+          "nodes",
+          "transitions",
+          "variables_read",
+          "variables_write",
+          "error_paths",
+          "timeout_paths",
+          "source_refs"
+        ],
+        "properties": {
+          "workflow_id": { "type": "string", "minLength": 1 },
+          "purpose": { "type": "string", "minLength": 1 },
+          "entry": { "type": "string", "minLength": 1 },
+          "nodes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "node_id",
+                "node_type",
+                "purpose",
+                "cards"
+              ],
+              "properties": {
+                "node_id": { "type": "string", "minLength": 1 },
+                "node_type": { "type": "string", "minLength": 1 },
+                "purpose": { "type": "string", "minLength": 1 },
+                "cards": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["card_id", "card_type", "purpose"],
+                    "properties": {
+                      "card_id": { "type": "string", "minLength": 1 },
+                      "card_type": { "type": "string", "minLength": 1 },
+                      "purpose": { "type": "string", "minLength": 1 },
+                      "specialist_required": { "type": "boolean" }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "transitions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["from", "to", "condition"],
+              "properties": {
+                "from": { "type": "string", "minLength": 1 },
+                "to": { "type": "string", "minLength": 1 },
+                "condition": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "variables_read": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "variables_write": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "error_paths": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "timeout_paths": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "source_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "artifact_requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["artifact_type", "target_id", "summary"],
+        "properties": {
+          "artifact_type": {
+            "type": "string",
+            "enum": [
+              "execute_code",
+              "hook",
+              "table",
+              "integration",
+              "action_or_autonomous"
+            ]
+          },
+          "target_id": { "type": "string", "minLength": 1 },
+          "summary": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "clarification_needed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question", "why_it_matters", "severity"],
+        "properties": {
+          "question": { "type": "string", "minLength": 1 },
+          "why_it_matters": { "type": "string", "minLength": 1 },
+          "severity": {
+            "type": "string",
+            "enum": ["blocking", "important", "nice_to_have"]
+          }
+        }
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}
+

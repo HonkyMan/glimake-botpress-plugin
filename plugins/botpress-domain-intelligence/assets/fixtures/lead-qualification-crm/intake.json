@@ -1,0 +1,23 @@
+{
+  "business_goal": "Qualify inbound leads and prepare a structured CRM handoff payload.",
+  "target_users": ["Potential customers", "Sales team"],
+  "channels": ["Webchat", "Email form callback"],
+  "required_data_to_collect": [
+    { "field": "company_name", "required": true, "description": "Lead company name." },
+    { "field": "website", "required": true, "description": "Lead website." },
+    { "field": "employee_count", "required": true, "description": "Estimated team size." },
+    { "field": "budget_range", "required": true, "description": "Expected budget range." },
+    { "field": "timeline", "required": true, "description": "Implementation timeline." },
+    { "field": "contact_email", "required": true, "description": "Primary contact email." }
+  ],
+  "business_rules": [
+    "High-intent leads should be marked for immediate sales follow-up.",
+    "CRM handoff must include a concise summary and qualification flags."
+  ],
+  "compliance_flags": ["Business contact data collection"],
+  "integrations_requested": ["Webhook"],
+  "out_of_scope": ["Direct payment collection"],
+  "unresolved_questions": [],
+  "source_refs": ["tasks/lead-qualification-crm/brief.md"]
+}
+

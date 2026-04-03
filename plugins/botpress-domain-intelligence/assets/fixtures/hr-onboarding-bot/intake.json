@@ -1,0 +1,33 @@
+{
+  "business_goal": "Pre-screen applicants and collect core hiring data before recruiter review.",
+  "target_users": ["Job applicants", "Recruiters"],
+  "channels": ["Telegram", "Webchat"],
+  "required_data_to_collect": [
+    { "field": "full_name", "required": true, "description": "Applicant full legal name." },
+    { "field": "telegram_username", "required": true, "description": "Telegram username for follow-up." },
+    { "field": "phone_number", "required": true, "description": "Primary phone number." },
+    { "field": "city", "required": true, "description": "Current city." },
+    { "field": "desired_position", "required": true, "description": "Role the candidate wants." },
+    { "field": "work_authorization", "required": true, "description": "Eligibility to work." },
+    { "field": "cv_file_url", "required": true, "description": "Uploaded CV file." },
+    { "field": "consent_to_data_processing", "required": true, "description": "Consent flag." }
+  ],
+  "business_rules": [
+    "The bot must explain why data is collected before capture starts.",
+    "Consent must be collected before CV upload and persistence.",
+    "Recruiters should receive a notification only after a complete submission."
+  ],
+  "compliance_flags": ["Personal data collection", "Consent required"],
+  "integrations_requested": ["Telegram", "Webchat"],
+  "out_of_scope": ["Automated interview scoring", "Contract generation"],
+  "unresolved_questions": [
+    {
+      "id": "retention-policy",
+      "question": "How long should candidate data stay in Botpress tables before archival or deletion?",
+      "why_it_matters": "Retention affects table lifecycle and recruiter process design.",
+      "severity": "important"
+    }
+  ],
+  "source_refs": ["tasks/hr-onboarding-bot/brief.md"]
+}
+

@@ -1,0 +1,59 @@
+{
+  "workflows": [
+    {
+      "workflow_id": "support-triage",
+      "purpose": "Capture issue details and route between autonomous FAQ handling and escalation.",
+      "entry": "Entry Node",
+      "nodes": [
+        {
+          "node_id": "capture-case",
+          "node_type": "Standard Node",
+          "purpose": "Capture the support issue details.",
+          "cards": [
+            { "card_id": "capture-case-fields", "card_type": "Capture Information", "purpose": "Capture product area, issue summary, urgency, and order number." }
+          ]
+        },
+        {
+          "node_id": "triage-autonomous",
+          "node_type": "Autonomous Node",
+          "purpose": "Resolve FAQ requests when possible or decide to escalate.",
+          "cards": [
+            { "card_id": "handoff-transition", "card_type": "Flow Logic", "purpose": "Route escalated cases to the human handoff path.", "specialist_required": true }
+          ]
+        },
+        {
+          "node_id": "persist-case",
+          "node_type": "Standard Node",
+          "purpose": "Persist the support case before escalation.",
+          "cards": [
+            { "card_id": "save-case", "card_type": "Execute Code", "purpose": "Save the support case and handoff summary.", "specialist_required": true }
+          ]
+        }
+      ],
+      "transitions": [
+        { "from": "capture-case", "to": "triage-autonomous", "condition": "Required issue fields are present" },
+        { "from": "triage-autonomous", "to": "persist-case", "condition": "Escalation is needed" }
+      ],
+      "variables_read": ["workflow.issueSummary", "workflow.urgency"],
+      "variables_write": ["workflow.escalationNeeded"],
+      "error_paths": ["Use the Error workflow if the case cannot be saved."],
+      "timeout_paths": ["Use the Timeout workflow for abandoned support sessions."],
+      "source_refs": [
+        "https://botpress.com/docs/studio/concepts/nodes/autonomous-node",
+        "https://botpress.com/docs/studio/concepts/cards/execute-code"
+      ]
+    }
+  ],
+  "artifact_requests": [
+    { "artifact_type": "action_or_autonomous", "target_id": "triage-autonomous", "summary": "Define Autonomous Node behavior and escalation criteria." },
+    { "artifact_type": "execute_code", "target_id": "save-case", "summary": "Persist the support case and summary." },
+    { "artifact_type": "table", "target_id": "support_cases", "summary": "Define the support case table." },
+    { "artifact_type": "integration", "target_id": "whatsapp-support", "summary": "Document the customer-facing support channel integration." }
+  ],
+  "clarification_needed": [],
+  "source_refs": [
+    "https://botpress.com/docs/studio/concepts/nodes/autonomous-node",
+    "https://botpress.com/docs/studio/concepts/workflows"
+  ]
+}
+

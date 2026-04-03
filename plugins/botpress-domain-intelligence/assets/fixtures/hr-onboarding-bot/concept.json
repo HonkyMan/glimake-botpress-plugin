@@ -1,0 +1,99 @@
+{
+  "solution_summary": "The bot uses a guided screening flow to collect required hiring data, store it in a Botpress table, and notify the recruiter after a complete submission.",
+  "modules": [
+    {
+      "module_id": "applicant-intake",
+      "name": "Applicant Intake",
+      "purpose": "Collect and validate applicant identity, contact data, and consent.",
+      "dependencies": ["candidate-applications-table", "recruiter-notification"],
+      "workflow_ids": ["main-screening", "submission-complete"]
+    }
+  ],
+  "workflows": [
+    {
+      "workflow_id": "main-screening",
+      "name": "Main Screening",
+      "purpose": "Guide the applicant through the intake journey.",
+      "module_id": "applicant-intake",
+      "built_in": false
+    },
+    {
+      "workflow_id": "submission-complete",
+      "name": "Submission Complete",
+      "purpose": "Confirm submission and close the flow cleanly.",
+      "module_id": "applicant-intake",
+      "built_in": false
+    }
+  ],
+  "variables_model": [
+    { "name": "workflow.fullName", "scope": "workflow", "description": "Applicant full name." },
+    { "name": "workflow.telegramUsername", "scope": "workflow", "description": "Telegram username." },
+    { "name": "workflow.phoneNumber", "scope": "workflow", "description": "Applicant phone number." },
+    { "name": "workflow.cvFileUrl", "scope": "workflow", "description": "Uploaded CV file URL." },
+    { "name": "conversation.applicationId", "scope": "conversation", "description": "Saved candidate row ID." }
+  ],
+  "table_model": [
+    {
+      "table_id": "candidate_applications",
+      "purpose": "Persistent storage for pre-screening submissions.",
+      "columns": [
+        { "name": "full_name", "type": "String", "searchable": true },
+        { "name": "telegram_username", "type": "String", "searchable": true },
+        { "name": "phone_number", "type": "String", "searchable": true },
+        { "name": "city", "type": "String", "searchable": false },
+        { "name": "desired_position", "type": "String", "searchable": true },
+        { "name": "work_authorization", "type": "String", "searchable": false },
+        { "name": "cv_file_url", "type": "String", "searchable": false },
+        { "name": "consent_to_data_processing", "type": "Boolean", "searchable": false }
+      ]
+    }
+  ],
+  "integrations_plan": [
+    {
+      "name": "Telegram",
+      "decision": "Install existing Telegram integration for candidate-facing conversations.",
+      "reasoning": "Telegram is a preferred channel and already documented as a Botpress integration path."
+    },
+    {
+      "name": "Webhook",
+      "decision": "Use a webhook call from Execute Code for recruiter notification.",
+      "reasoning": "A recruiter-side system can receive a clean submission payload without building a full custom integration."
+    }
+  ],
+  "hooks_plan": [
+    {
+      "name": "After Turn End",
+      "decision": "Optional token-usage tracking hook for operational analytics.",
+      "reasoning": "It keeps spend visibility outside the applicant workflow."
+    }
+  ],
+  "risks": [
+    "Data retention policy is not yet defined.",
+    "CV upload size limits and file handling rules need confirmation."
+  ],
+  "assumptions": [
+    "Recruiter notification can be delivered through a webhook endpoint.",
+    "Consent text is provided by the business before production launch."
+  ],
+  "mermaid_diagrams": [
+    {
+      "diagram_id": "main-screening-flow",
+      "workflow_id": "main-screening",
+      "title": "Applicant intake flow",
+      "diagram": "flowchart TD\n  Start --> Explain --> Consent --> Capture --> Upload --> Save --> Notify --> End"
+    }
+  ],
+  "clarification_needed": [
+    {
+      "question": "What retention period should apply to candidate application data?",
+      "why_it_matters": "It affects lifecycle rules for the candidate table.",
+      "severity": "important"
+    }
+  ],
+  "source_refs": [
+    "https://botpress.com/docs/studio/concepts/workflows",
+    "https://botpress.com/docs/studio/concepts/tables",
+    "https://botpress.com/docs/studio/concepts/hooks",
+    "https://botpress.com/docs/studio/concepts/cards/execute-code"
+  ]
+}

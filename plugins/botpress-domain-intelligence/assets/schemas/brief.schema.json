@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "brief.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "business_goal",
+    "target_users",
+    "channels",
+    "required_data_to_collect",
+    "business_rules",
+    "compliance_flags",
+    "integrations_requested",
+    "out_of_scope",
+    "unresolved_questions",
+    "source_refs"
+  ],
+  "properties": {
+    "business_goal": { "type": "string", "minLength": 1 },
+    "target_users": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "channels": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "required_data_to_collect": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["field", "required", "description"],
+        "properties": {
+          "field": { "type": "string", "minLength": 1 },
+          "required": { "type": "boolean" },
+          "description": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "business_rules": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "compliance_flags": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "integrations_requested": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "out_of_scope": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "unresolved_questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "question", "why_it_matters", "severity"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "question": { "type": "string", "minLength": 1 },
+          "why_it_matters": { "type": "string", "minLength": 1 },
+          "severity": {
+            "type": "string",
+            "enum": ["blocking", "important", "nice_to_have"]
+          }
+        }
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}
+

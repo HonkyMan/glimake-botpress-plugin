@@ -1,0 +1,63 @@
+{
+  "solution_summary": "The bot triages support issues, handles common answers through a knowledge-first path, and escalates urgent or unresolved cases to a human handoff workflow.",
+  "modules": [
+    {
+      "module_id": "support-triage",
+      "name": "Support Triage",
+      "purpose": "Classify issue urgency, answer common questions, and escalate when needed.",
+      "dependencies": ["case_table", "human_handoff"],
+      "workflow_ids": ["support-triage"]
+    }
+  ],
+  "workflows": [
+    {
+      "workflow_id": "support-triage",
+      "name": "Support Triage",
+      "purpose": "Route between FAQ resolution and human escalation.",
+      "module_id": "support-triage",
+      "built_in": false
+    }
+  ],
+  "variables_model": [
+    { "name": "workflow.issueSummary", "scope": "workflow", "description": "Customer issue summary." },
+    { "name": "workflow.urgency", "scope": "workflow", "description": "Urgency level." },
+    { "name": "workflow.escalationNeeded", "scope": "workflow", "description": "Escalation decision." }
+  ],
+  "table_model": [
+    {
+      "table_id": "support_cases",
+      "purpose": "Store support case snapshots before handoff completion.",
+      "columns": [
+        { "name": "product_area", "type": "String", "searchable": true },
+        { "name": "issue_summary", "type": "String", "searchable": true },
+        { "name": "urgency", "type": "String", "searchable": true },
+        { "name": "order_number", "type": "String", "searchable": true },
+        { "name": "escalation_needed", "type": "Boolean", "searchable": false }
+      ]
+    }
+  ],
+  "integrations_plan": [
+    {
+      "name": "WhatsApp",
+      "decision": "Support customer conversations through the documented WhatsApp integration path.",
+      "reasoning": "WhatsApp is a preferred support channel."
+    }
+  ],
+  "hooks_plan": [],
+  "risks": ["Handoff destination and SLA rules need operational confirmation."],
+  "assumptions": ["A human support destination already exists outside the bot."],
+  "mermaid_diagrams": [
+    {
+      "diagram_id": "support-triage-flow",
+      "workflow_id": "support-triage",
+      "title": "Support triage flow",
+      "diagram": "flowchart TD\n  Start --> Capture --> Decide\n  Decide --> Resolve --> End\n  Decide --> Escalate --> End"
+    }
+  ],
+  "clarification_needed": [],
+  "source_refs": [
+    "https://botpress.com/docs/studio/concepts/nodes/autonomous-node",
+    "https://botpress.com/docs/studio/concepts/workflows",
+    "https://botpress.com/docs/studio/concepts/tables"
+  ]
+}

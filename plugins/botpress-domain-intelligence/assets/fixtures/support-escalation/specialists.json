@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "artifact_type": "action_or_autonomous",
+      "target_id": "triage-autonomous",
+      "rationale": "Autonomous Node behavior is appropriate for FAQ resolution with a fallback to human escalation.",
+      "implementation_steps": [
+        "Load support knowledge and escalation rules into the Autonomous Node instructions.",
+        "Expose a narrow action that marks workflow.escalationNeeded when human handoff is required.",
+        "Route unresolved or urgent issues to the persistence node."
+      ],
+      "code_or_config": {
+        "language": "markdown",
+        "content": "Autonomous Node instructions should resolve FAQ requests when confidence is high and set workflow.escalationNeeded = true for urgent or unresolved cases."
+      },
+      "validation_rules": [
+        "Actions must stay inside the Autonomous Node boundary.",
+        "Escalation criteria must mention urgency and unresolved state."
+      ],
+      "source_refs": [
+        "https://botpress.com/docs/studio/concepts/nodes/autonomous-node",
+        "https://botpress.com/docs/studio/concepts/actions"
+      ]
+    },
+    {
+      "artifact_type": "execute_code",
+      "target_id": "save-case",
+      "rationale": "Execute Code can persist a support case snapshot before handoff.",
+      "implementation_steps": [
+        "Build the support case payload from workflow variables.",
+        "Post the handoff summary to an operational webhook if one exists.",
+        "Store the saved case identifier in conversation scope."
+      ],
+      "code_or_config": {
+        "language": "javascript",
+        "content": "const payload = {\n  productArea: workflow.productArea,\n  issueSummary: workflow.issueSummary,\n  urgency: workflow.urgency,\n  orderNumber: workflow.orderNumber,\n  escalationNeeded: workflow.escalationNeeded\n};\n\nconst response = await axios.post(env.SUPPORT_WEBHOOK_URL, payload);\nconversation.supportCaseId = response.data?.caseId ?? \"pending\";"
+      },
+      "validation_rules": [
+        "No imports or require calls.",
+        "Support webhook URL must come from env.SUPPORT_WEBHOOK_URL."
+      ],
+      "source_refs": ["https://botpress.com/docs/studio/concepts/cards/execute-code"]
+    },
+    {
+      "artifact_type": "table",
+      "target_id": "support_cases",
+      "rationale": "Store support triage context so the human agent receives a structured case snapshot.",
+      "implementation_steps": [
+        "Create the support_cases table.",
+        "Make issue_summary, urgency, and order_number searchable."
+      ],
+      "code_or_config": {
+        "language": "markdown",
+        "content": "Columns: product_area, issue_summary, urgency, order_number, escalation_needed."
+      },
+      "validation_rules": ["Do not exceed Botpress table limits."],
+      "source_refs": ["https://botpress.com/docs/studio/concepts/tables"]
+    },
+    {
+      "artifact_type": "integration",
+      "target_id": "whatsapp-support",
+      "rationale": "WhatsApp can act as a documented customer-facing support channel.",
+      "implementation_steps": [
+        "Configure the WhatsApp integration for inbound support conversations.",
+        "Verify that the triage workflow is the entrypoint for WhatsApp traffic."
+      ],
+      "code_or_config": {
+        "language": "markdown",
+        "content": "WhatsApp configuration should be completed before channel-level UAT."
+      },
+      "validation_rules": ["Confirm channel credentials before UAT."],
+      "source_refs": ["https://botpress.com/docs/integrations/integration-guides/whatsapp/introduction"]
+    }
+  ],
+  "clarification_needed": [],
+  "source_refs": [
+    "https://botpress.com/docs/studio/concepts/nodes/autonomous-node",
+    "https://botpress.com/docs/studio/concepts/actions",
+    "https://botpress.com/docs/studio/concepts/cards/execute-code",
+    "https://botpress.com/docs/integrations/integration-guides/whatsapp/introduction"
+  ]
+}
+

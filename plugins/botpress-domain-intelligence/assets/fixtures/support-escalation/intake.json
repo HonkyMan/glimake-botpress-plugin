@@ -1,0 +1,22 @@
+{
+  "business_goal": "Handle support intake, answer common questions, and escalate urgent or unresolved issues to a human.",
+  "target_users": ["Customers", "Support agents"],
+  "channels": ["Webchat", "WhatsApp"],
+  "required_data_to_collect": [
+    { "field": "product_area", "required": true, "description": "Product or feature area affected." },
+    { "field": "issue_summary", "required": true, "description": "Short issue summary." },
+    { "field": "urgency", "required": true, "description": "Urgency level." },
+    { "field": "order_number", "required": false, "description": "Order number when relevant." }
+  ],
+  "business_rules": [
+    "Urgent cases should be escalated to a human quickly.",
+    "Resolvable FAQ cases should stay self-serve.",
+    "Escalation must include a case summary."
+  ],
+  "compliance_flags": ["Customer support data collection"],
+  "integrations_requested": ["WhatsApp", "Webhook"],
+  "out_of_scope": ["Remote device control"],
+  "unresolved_questions": [],
+  "source_refs": ["tasks/support-escalation/brief.md"]
+}
+

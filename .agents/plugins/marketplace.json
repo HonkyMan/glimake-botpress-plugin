@@ -1,0 +1,20 @@
+{
+  "name": "glimake-botpress-marketplace",
+  "interface": {
+    "displayName": "Glimake Botpress Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "botpress-domain-intelligence",
+      "source": {
+        "source": "local",
+        "path": "./plugins/botpress-domain-intelligence"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "workflows": [
+    {
+      "workflow_id": "lead-qualification",
+      "purpose": "Capture lead qualification inputs and push CRM handoff data.",
+      "entry": "Entry Node",
+      "nodes": [
+        {
+          "node_id": "capture-lead",
+          "node_type": "Standard Node",
+          "purpose": "Collect company, budget, and timing information.",
+          "cards": [
+            { "card_id": "capture-lead-fields", "card_type": "Capture Information", "purpose": "Collect lead data." }
+          ]
+        },
+        {
+          "node_id": "qualify-and-handoff",
+          "node_type": "Standard Node",
+          "purpose": "Classify the lead and send CRM handoff.",
+          "cards": [
+            { "card_id": "crm-handoff", "card_type": "Execute Code", "purpose": "Compute qualification and post the CRM payload.", "specialist_required": true },
+            { "card_id": "send-thanks", "card_type": "Send Messages", "purpose": "Confirm the inquiry was received." }
+          ]
+        }
+      ],
+      "transitions": [
+        { "from": "capture-lead", "to": "qualify-and-handoff", "condition": "Required lead fields are present" }
+      ],
+      "variables_read": ["workflow.companyName", "workflow.budgetRange"],
+      "variables_write": ["workflow.salesPriority"],
+      "error_paths": ["Transition to the Error workflow if the CRM handoff fails."],
+      "timeout_paths": ["Use the Timeout workflow for abandoned qualification sessions."],
+      "source_refs": [
+        "https://botpress.com/docs/studio/concepts/cards/capture-information",
+        "https://botpress.com/docs/studio/concepts/cards/execute-code"
+      ]
+    }
+  ],
+  "artifact_requests": [
+    { "artifact_type": "execute_code", "target_id": "crm-handoff", "summary": "Compute priority and send the CRM payload." },
+    { "artifact_type": "table", "target_id": "qualified_leads", "summary": "Define the qualified leads table." },
+    { "artifact_type": "integration", "target_id": "crm-webhook", "summary": "Document webhook-based CRM handoff." }
+  ],
+  "clarification_needed": [],
+  "source_refs": [
+    "https://botpress.com/docs/studio/concepts/workflows",
+    "https://botpress.com/docs/studio/concepts/cards/send-messages"
+  ]
+}
+

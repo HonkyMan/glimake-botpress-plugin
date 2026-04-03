@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "concept.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "solution_summary",
+    "modules",
+    "workflows",
+    "variables_model",
+    "table_model",
+    "integrations_plan",
+    "hooks_plan",
+    "risks",
+    "assumptions",
+    "mermaid_diagrams",
+    "clarification_needed",
+    "source_refs"
+  ],
+  "properties": {
+    "solution_summary": { "type": "string", "minLength": 1 },
+    "modules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["module_id", "name", "purpose", "dependencies", "workflow_ids"],
+        "properties": {
+          "module_id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "purpose": { "type": "string", "minLength": 1 },
+          "dependencies": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "workflow_ids": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "workflows": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["workflow_id", "name", "purpose", "module_id", "built_in"],
+        "properties": {
+          "workflow_id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "purpose": { "type": "string", "minLength": 1 },
+          "module_id": { "type": "string", "minLength": 1 },
+          "built_in": { "type": "boolean" }
+        }
+      }
+    },
+    "variables_model": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "scope", "description"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "scope": {
+            "type": "string",
+            "enum": ["user", "conversation", "workflow", "bot", "configuration"]
+          },
+          "description": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "table_model": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["table_id", "purpose", "columns"],
+        "properties": {
+          "table_id": { "type": "string", "minLength": 1 },
+          "purpose": { "type": "string", "minLength": 1 },
+          "columns": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "type", "searchable"],
+              "properties": {
+                "name": { "type": "string", "minLength": 1 },
+                "type": { "type": "string", "minLength": 1 },
+                "searchable": { "type": "boolean" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "integrations_plan": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/namedPlanItem" }
+    },
+    "hooks_plan": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/namedPlanItem" }
+    },
+    "risks": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "mermaid_diagrams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["diagram_id", "workflow_id", "title", "diagram"],
+        "properties": {
+          "diagram_id": { "type": "string", "minLength": 1 },
+          "workflow_id": { "type": "string", "minLength": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "diagram": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "clarification_needed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question", "why_it_matters", "severity"],
+        "properties": {
+          "question": { "type": "string", "minLength": 1 },
+          "why_it_matters": { "type": "string", "minLength": 1 },
+          "severity": {
+            "type": "string",
+            "enum": ["blocking", "important", "nice_to_have"]
+          }
+        }
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    }
+  },
+  "$defs": {
+    "namedPlanItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "decision", "reasoning"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "decision": { "type": "string", "minLength": 1 },
+        "reasoning": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}
+

@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "artifact_type": "execute_code",
+      "target_id": "save-application",
+      "rationale": "Use Execute Code to save one completed application and push a recruiter notification without adding custom runtime infrastructure.",
+      "implementation_steps": [
+        "Build a payload from workflow-scoped applicant variables.",
+        "Post the recruiter notification payload to the webhook URL from configuration.",
+        "Mark the conversation with the saved application identifier."
+      ],
+      "code_or_config": {
+        "language": "javascript",
+        "content": "const payload = {\n  fullName: workflow.fullName,\n  telegramUsername: workflow.telegramUsername,\n  phoneNumber: workflow.phoneNumber,\n  city: workflow.city,\n  desiredPosition: workflow.desiredPosition,\n  workAuthorization: workflow.workAuthorization,\n  cvFileUrl: workflow.cvFileUrl,\n  consentToDataProcessing: workflow.consentToDataProcessing\n};\n\nconst response = await axios.post(env.RECRUITER_WEBHOOK_URL, payload);\nconversation.applicationId = response.data?.applicationId ?? \"pending\";\nworkflow.applicationSubmitted = true;"
+      },
+      "validation_rules": [
+        "No imports or require calls.",
+        "Webhook URL must come from env.RECRUITER_WEBHOOK_URL.",
+        "The code must set conversation.applicationId."
+      ],
+      "source_refs": [
+        "https://botpress.com/docs/studio/concepts/cards/execute-code"
+      ]
+    },
+    {
+      "artifact_type": "table",
+      "target_id": "candidate_applications",
+      "rationale": "Store one row per completed application with searchable identity fields.",
+      "implementation_steps": [
+        "Create the candidate_applications table in the Botpress explorer.",
+        "Add searchable identity and role fields.",
+        "Keep CV and consent columns non-searchable."
+      ],
+      "code_or_config": {
+        "language": "markdown",
+        "content": "Columns: full_name, telegram_username, phone_number, city, desired_position, work_authorization, cv_file_url, consent_to_data_processing."
+      },
+      "validation_rules": [
+        "Do not exceed 20 columns.",
+        "Mark full_name, telegram_username, phone_number, and desired_position as searchable."
+      ],
+      "source_refs": [
+        "https://botpress.com/docs/studio/concepts/tables"
+      ]
+    },
+    {
+      "artifact_type": "integration",
+      "target_id": "telegram-channel",
+      "rationale": "Use the existing Telegram integration for applicant-facing conversations.",
+      "implementation_steps": [
+        "Install the Telegram integration in Botpress.",
+        "Configure the channel credentials in the integration setup form.",
+        "Connect the bot workflow entrypoint to Telegram traffic."
+      ],
+      "code_or_config": {
+        "language": "markdown",
+        "content": "Required env/config values depend on Telegram bot credentials and the recruiter webhook URL."
+      },
+      "validation_rules": [
+        "Telegram must be configured before production testing.",
+        "Webhook URL must be available before recruiter notifications are enabled."
+      ],
+      "source_refs": [
+        "https://botpress.com/docs/integrations/integration-guides/telegram"
+      ]
+    },
+    {
+      "artifact_type": "hook",
+      "target_id": "after-turn-end-cost",
+      "rationale": "After Turn End is the correct hook type for per-turn token and cost tracking.",
+      "implementation_steps": [
+        "Create a new After Turn End hook in Botpress.",
+        "Read billed token metadata from the turn metadata object.",
+        "Persist or forward the metric according to operations needs."
+      ],
+      "code_or_config": {
+        "language": "javascript",
+        "content": "if (metadata?.tokens?.billedTokens) {\n  bot.lastTurnBilledTokens = metadata.tokens.billedTokens;\n}"
+      },
+      "validation_rules": [
+        "Hook type must be After Turn End.",
+        "The code must not mutate workflow state."
+      ],
+      "source_refs": [
+        "https://botpress.com/docs/studio/concepts/hooks"
+      ]
+    }
+  ],
+  "clarification_needed": [],
+  "source_refs": [
+    "https://botpress.com/docs/studio/concepts/cards/execute-code",
+    "https://botpress.com/docs/studio/concepts/tables",
+    "https://botpress.com/docs/studio/concepts/hooks",
+    "https://botpress.com/docs/integrations/integration-guides/telegram"
+  ]
+}
+
